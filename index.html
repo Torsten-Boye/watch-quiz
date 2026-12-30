@@ -180,6 +180,12 @@
     main { max-width: 1240px; }
     #options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
   }
+  .choice { display: flex; gap: 8px; margin-bottom: 18px; }
+  .choice button { margin: 0; }
+  .choice button[aria-pressed="true"] { background: var(--green-700); color: var(--ivory); }
+  label.field { display: block; margin-bottom: 8px; font-size: .72rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  .stepper button { width: auto; min-width: 72px; }
+  #count { flex: 1; min-width: 0; text-align: center; font: 500 1.4rem var(--sans); color: var(--ink); border: 1px solid var(--line); border-radius: 3px; background: #fff; }
   .zoomable { cursor: zoom-in; }
   html:has(#zoom[open]) { overflow: hidden; }
   #zoom { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; border: 0; background: #fff; overflow: hidden; }
@@ -202,15 +208,25 @@
     <circle cx="32" cy="32" r="2.5" fill="#c6a15b"/>
   </svg>
   <h1>Urhandleren</h1>
-  <p>Watch Quiz</p>
+  <p data-t="subtitle">Watch Quiz</p>
 </header>
 
 <main>
 <div class="panel single" id="start">
   <section class="card">
-    <h2 tabindex="-1">Rolex quiz</h2>
-    <p class="lead">20 random watches. For each photo, pick the one description where every detail is right: model, nickname, case, material, bezel, strap and dial. You see the solution right after each answer and a summary at the end.</p>
-    <button type="button" class="primary" id="start-button">Start quiz</button>
+    <h2 tabindex="-1" data-t="heading">Rolex quiz</h2>
+    <div class="choice" role="group" aria-label="Language / Sprog">
+      <button type="button" id="lang-en" lang="en" aria-pressed="true">English</button>
+      <button type="button" id="lang-da" lang="da" aria-pressed="false">Dansk</button>
+    </div>
+    <p class="lead" id="lead"></p>
+    <label class="field" for="count" data-t="count">Number of questions</label>
+    <div class="choice stepper">
+      <button type="button" id="less">−10</button>
+      <input type="number" id="count" value="10" min="1" max="200" inputmode="numeric">
+      <button type="button" id="more">+10</button>
+    </div>
+    <button type="button" class="primary" id="start-button" data-t="start">Start quiz</button>
     <p class="note" id="start-note"></p>
   </section>
 </div>
@@ -222,26 +238,26 @@
     <div id="options" role="group" aria-labelledby="question"></div>
     <div id="explain" aria-live="polite" hidden></div>
     <button type="button" class="primary" id="next" disabled>Next</button>
-    <button type="button" id="quit">Quit quiz</button>
+    <button type="button" id="quit" data-t="quit">Quit quiz</button>
     <p class="sr-only" id="verdict" aria-live="assertive"></p>
-    <p class="note">Keys 1–6 choose an answer, Enter continues. The first choice counts.</p>
+    <p class="note" data-t="keys">Keys 1–6 choose an answer, Enter continues. The first choice counts.</p>
   </section>
 </div>
 
 <div class="panel" id="results" hidden>
   <section class="card">
-    <h2 tabindex="-1">Result</h2>
-    <div class="row"><span>Correct</span><span id="r-right"></span></div>
-    <div class="row"><span>Wrong</span><span id="r-wrong"></span></div>
-    <div class="row"><span>Time</span><span id="r-time"></span></div>
+    <h2 tabindex="-1" data-t="result">Result</h2>
+    <div class="row"><span data-t="right">Correct</span><span id="r-right"></span></div>
+    <div class="row"><span data-t="wrong">Wrong</span><span id="r-wrong"></span></div>
+    <div class="row"><span data-t="time">Time</span><span id="r-time"></span></div>
     <div class="result" id="r-box">
-      <div class="title">Score</div>
+      <div class="title" data-t="score">Score</div>
       <output id="r-score"></output>
     </div>
-    <button type="button" class="primary" id="again">New quiz</button>
+    <button type="button" class="primary" id="again" data-t="again">New quiz</button>
   </section>
   <section class="card">
-    <h2>Your answers</h2>
+    <h2 data-t="answers">Your answers</h2>
     <div id="review"></div>
   </section>
 </div>
@@ -252,13 +268,46 @@
   <div class="zoom-bar">
     <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
     <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-    <button type="button" id="zoom-close">Close</button>
+    <button type="button" id="zoom-close" data-t="close">Close</button>
   </div>
 </dialog>
 
 <script src="watches.js"></script>
+<script src="da.js"></script>
 <script>
-  const QUESTIONS = 20;
+  const DEFAULT_QUESTIONS = 10, STEP = 10;
+  // All text shown by the app. The watch data is translated by da.js.
+  const TEXT = {
+    en: {
+      title: "Urhandleren · Watch Quiz", subtitle: "Watch Quiz", heading: "Rolex quiz", count: "Number of questions",
+      lead: n => `${n} random ${n === 1 ? "watch" : "watches"}. For each photo, pick the one description where every detail is right: model, nickname, case type, case, bezel, strap and dial. You see the solution right after each answer and a summary at the end.`,
+      start: "Start quiz", collection: n => `${n} watches in the collection.`, failed: "Could not load watches.js.",
+      model: "Model", nickname: "Nickname", case: "Case type", material: "Case", bezel: "Bezel", strap: "Strap", dial: "Dial",
+      watch: (i, n) => `Watch ${i} of ${n}`, tally: n => `Correct: ${n}`, next: "Next", seeResult: "See result", quit: "Quit quiz",
+      keys: "Keys 1–6 choose an answer, Enter continues. The first choice counts.",
+      correctAnswer: "Correct answer", yourAnswer: "Your answer", isCorrect: "Correct", isWrong: "Wrong",
+      wrongSpoken: "Wrong, the correct answer is highlighted", whatWrong: "What was wrong",
+      result: "Result", right: "Correct", wrong: "Wrong", time: "Time", score: "Score", again: "New quiz", answers: "Your answers",
+      seconds: (m, s) => `${m} min ${s} s`, close: "Close", zoomIn: "Zoom in", zoomOut: "Zoom out",
+      photo: "The watch to identify. Press Enter to zoom.", zoomPhoto: "Zoomed watch", zoomHint: "Click to zoom", zoomWatch: n => `Zoom watch ${n}`,
+    },
+    da: {
+      title: "Urhandleren · Ur-quiz", subtitle: "Ur-quiz", heading: "Rolex-quiz", count: "Antal spørgsmål",
+      lead: n => `${n} ${n === 1 ? "tilfældigt ur" : "tilfældige ure"}. Vælg for hvert foto den ene beskrivelse, hvor alle detaljer er rigtige: model, kælenavn, kassetype, kasse, krans, lænke og urskive. Du ser løsningen efter hvert svar og en oversigt til sidst.`,
+      start: "Start quiz", collection: n => `${n} ure i samlingen.`, failed: "Kunne ikke indlæse watches.js.",
+      model: "Model", nickname: "Kælenavn", case: "Kassetype", material: "Kasse", bezel: "Krans", strap: "Lænke", dial: "Urskive",
+      watch: (i, n) => `Ur ${i} af ${n}`, tally: n => `Rigtige: ${n}`, next: "Næste", seeResult: "Se resultat", quit: "Afslut quiz",
+      keys: "Tast 1–6 for at vælge et svar, Enter går videre. Det første valg tæller.",
+      correctAnswer: "Rigtigt svar", yourAnswer: "Dit svar", isCorrect: "Rigtigt", isWrong: "Forkert",
+      wrongSpoken: "Forkert, det rigtige svar er markeret", whatWrong: "Det var forkert",
+      result: "Resultat", right: "Rigtige", wrong: "Forkerte", time: "Tid", score: "Score", again: "Ny quiz", answers: "Dine svar",
+      seconds: (m, s) => `${m} min. ${s} sek.`, close: "Luk", zoomIn: "Zoom ind", zoomOut: "Zoom ud",
+      photo: "Uret, der skal genkendes. Tryk Enter for at zoome.", zoomPhoto: "Forstørret ur", zoomHint: "Klik for at zoome", zoomWatch: n => `Zoom på ur ${n}`,
+    },
+  };
+  let lang = "en", t = TEXT.en;
+  // A value from the watch data in the chosen language.
+  const tr = value => lang === "da" && window.DA?.[value] || value;
   const $ = id => document.getElementById(id);
   const watches = window.WATCHES || [];
   let round = [], picks = [], index = 0, startedAt = 0;
@@ -273,13 +322,13 @@
   }
 
   const lines = a => [
-    ["Model", a.name],
-    ...(a.nickname ? [["Nickname", a.nickname]] : []),
-    ["Case", a.caseType],
-    ["Material", a.caseMaterial],
-    ["Bezel", a.bezel],
-    ["Strap", `${a.strapType} · ${a.strapMaterial}`],
-    ["Dial", a.dial],
+    [t.model, a.name],
+    ...(a.nickname ? [[t.nickname, a.nickname]] : []),
+    [t.case, a.caseType],
+    [t.material, tr(a.caseMaterial)],
+    [t.bezel, tr(a.bezel)],
+    [t.strap, `${tr(a.strapType)} · ${tr(a.strapMaterial)}`],
+    [t.dial, tr(a.dial)],
   ];
 
   // Case sizes each model has been made in, used to explain a wrong size.
@@ -306,19 +355,31 @@
     "Yacht-Master II": "44 mm",
   };
 
+  const sizes = name => lang === "da"
+    ? SIZES[name].replace(" or ", " eller ").replace("about", "ca.")
+        .replace("for vintage hand-wound models", "for ældre modeller med manuelt optræk").replace("in the 1950s", "i 1950’erne")
+    : SIZES[name];
+
   // One sentence for every detail of the chosen answer that is wrong.
   function explain(picked, truth) {
     const size = a => a.caseType.match(/\d+ mm/)[0];
+    const da = lang === "da";
     const texts = [];
-    if (picked.name !== truth.name) texts.push(`The model is ${truth.name}, not ${picked.name}.`);
-    if (picked.nickname !== truth.nickname) texts.push(`The nickname is ${truth.nickname}, not ${picked.nickname}.`);
-    if (picked.caseType !== truth.caseType) texts.push(
-      `${truth.name} case sizes can only be ${SIZES[truth.name]}, so ${size(picked)} does not exist. This one is ${size(truth)}.`);
-    if (picked.caseMaterial !== truth.caseMaterial) texts.push(`The material is ${truth.caseMaterial}, not ${picked.caseMaterial}.`);
-    if (picked.bezel !== truth.bezel) texts.push(`The bezel is “${truth.bezel}”, not “${picked.bezel}”.`);
-    if (picked.strapType !== truth.strapType) texts.push(`The strap is ${truth.strapType}, not ${picked.strapType}.`);
-    if (picked.strapMaterial !== truth.strapMaterial) texts.push(`The strap material is ${truth.strapMaterial}, not ${picked.strapMaterial}.`);
-    if (picked.dial !== truth.dial) texts.push(`The dial is ${truth.dial}, not ${picked.dial}.`);
+    const add = (field, en, dan, show = tr) => {
+      if (picked[field] === truth[field]) return;
+      const right = show(truth[field]), wrong = show(picked[field]);
+      texts.push(da ? `${dan} ${right}, ikke ${wrong}.` : `${en} ${right}, not ${wrong}.`);
+    };
+    add("name", "The model is", "Modellen er");
+    add("nickname", "The nickname is", "Kælenavnet er");
+    if (picked.caseType !== truth.caseType) texts.push(da
+      ? `${truth.name} findes kun i ${sizes(truth.name)}, så ${size(picked)} eksisterer ikke. Dette ur er ${size(truth)}.`
+      : `${truth.name} case sizes can only be ${sizes(truth.name)}, so ${size(picked)} does not exist. This one is ${size(truth)}.`);
+    add("caseMaterial", "The case is", "Kassen er");
+    add("bezel", "The bezel is", "Kransen er", value => `“${tr(value)}”`);
+    add("strapType", "The strap is", "Lænken er");
+    add("strapMaterial", "The strap material is", "Lænkens materiale er");
+    add("dial", "The dial is", "Urskiven er");
     return texts;
   }
 
@@ -335,8 +396,40 @@
     $(screen).querySelector("h2").focus({ preventScroll: true });
   }
 
+  // The chosen settings are kept for the next visit, where the browser allows it.
+  function load(key) { try { return localStorage.getItem(key); } catch { return null; } }
+  function save(key, value) { try { localStorage.setItem(key, value); } catch {} }
+
+  // A whole number from 1 to the size of the collection (at most 200).
+  function setCount(value) {
+    const n = Math.round(Number(value));
+    const max = Math.min(200, watches.length || 200);
+    $("count").value = value === "" || Number.isNaN(n) ? DEFAULT_QUESTIONS : Math.min(max, Math.max(1, n));
+    $("lead").textContent = t.lead(Number($("count").value));
+    save("count", $("count").value);
+  }
+
+  function setLanguage(code) {
+    lang = code === "da" ? "da" : "en";
+    t = TEXT[lang];
+    document.documentElement.lang = lang;
+    document.title = t.title;
+    for (const node of document.querySelectorAll("[data-t]")) node.textContent = t[node.dataset.t];
+    for (const id of ["en", "da"]) $(`lang-${id}`).setAttribute("aria-pressed", String(id === lang));
+    $("photo").alt = t.photo;
+    $("photo").title = t.zoomHint;
+    $("zoom-img").alt = t.zoomPhoto;
+    $("zoom-in").setAttribute("aria-label", t.zoomIn);
+    $("zoom-out").setAttribute("aria-label", t.zoomOut);
+    $("zoom").setAttribute("aria-label", t.zoomPhoto);
+    $("start-note").textContent = watches.length ? t.collection(watches.length) : t.failed;
+    setCount($("count").value);
+    save("lang", lang);
+  }
+
   function start() {
-    round = shuffle(watches).slice(0, QUESTIONS).map(watch => ({ watch, answers: shuffle(watch.answers) }));
+    setCount($("count").value);
+    round = shuffle(watches).slice(0, Number($("count").value)).map(watch => ({ watch, answers: shuffle(watch.answers) }));
     picks = [];
     index = 0;
     startedAt = Date.now();
@@ -346,14 +439,14 @@
   function showQuestion() {
     const { watch, answers } = round[index];
     $("photo").src = watch.image;
-    $("question").textContent = `Watch ${index + 1} of ${round.length}`;
-    $("tally").textContent = `Correct: ${score()}`;
+    $("question").textContent = t.watch(index + 1, round.length);
+    $("tally").textContent = t.tally(score());
     $("verdict").textContent = "";
     $("explain").hidden = true;
     $("options").innerHTML = answers.map((a, i) =>
       `<button type="button" class="option" data-i="${i}">${specs(a)}</button>`).join("");
     $("next").disabled = true;
-    $("next").textContent = index === round.length - 1 ? "See result" : "Next";
+    $("next").textContent = index === round.length - 1 ? t.seeResult : t.next;
     show("quiz");
     if (round[index + 1]) new Image().src = round[index + 1].watch.image; // preload
   }
@@ -371,18 +464,18 @@
       button.setAttribute("aria-disabled", "true");
       if (answers[n].correct) {
         button.classList.add("correct");
-        button.innerHTML = `<span class="verdict">✓ Correct answer</span>` +
+        button.innerHTML = `<span class="verdict">✓ ${t.correctAnswer}</span>` +
           (picked.correct ? specs(truth) : specs(truth, picked, "right"));
       } else if (n === i) {
         button.classList.add("incorrect");
-        button.innerHTML = `<span class="verdict">✗ Your answer</span>` + specs(picked, truth, "wrong");
+        button.innerHTML = `<span class="verdict">✗ ${t.yourAnswer}</span>` + specs(picked, truth, "wrong");
       }
     });
-    $("tally").textContent = `Correct: ${score()}`;
-    $("verdict").textContent = picked.correct ? "Correct" : "Wrong, the correct answer is highlighted";
+    $("tally").textContent = t.tally(score());
+    $("verdict").textContent = picked.correct ? t.isCorrect : t.wrongSpoken;
     $("explain").hidden = picked.correct;
     $("explain").innerHTML = picked.correct ? "" :
-      `<b>What was wrong</b><ul>${explain(picked, truth).map(text => `<li>${text}</li>`).join("")}</ul>`;
+      `<b>${t.whatWrong}</b><ul>${explain(picked, truth).map(text => `<li>${text}</li>`).join("")}</ul>`;
     $("next").disabled = false;
     $("next").focus({ preventScroll: true });
     if (!picked.correct) $("next").scrollIntoView?.({ block: "nearest" });
@@ -404,16 +497,16 @@
     const seconds = Math.round((Date.now() - startedAt) / 1000);
     $("r-right").textContent = right;
     $("r-wrong").textContent = graded.length - right;
-    $("r-time").textContent = `${Math.floor(seconds / 60)} min ${seconds % 60} s`;
+    $("r-time").textContent = t.seconds(Math.floor(seconds / 60), seconds % 60);
     $("r-score").textContent = `${right} / ${graded.length} · ${Math.round(right / graded.length * 100)} %`;
     $("r-box").classList.toggle("loss", right < graded.length / 2);
     $("review").innerHTML = graded.map((g, i) => `
       <article class="review">
-        <img src="${g.watch.image}" class="zoomable" alt="Zoom watch ${i + 1}" loading="lazy" tabindex="0" title="Click to zoom">
+        <img src="${g.watch.image}" class="zoomable" alt="${t.zoomWatch(i + 1)}" loading="lazy" tabindex="0" title="${t.zoomHint}">
         <div>
-          <h3 class="${g.ok ? "ok" : "bad"}">${i + 1}. ${g.ok ? "✓ Correct" : "✗ Wrong"}</h3>
-          ${g.ok ? specs(g.truth) : `<h4>Your answer</h4>${specs(g.picked, g.truth, "wrong")}
-          <h4>Correct answer</h4>${specs(g.truth, g.picked, "right")}`}
+          <h3 class="${g.ok ? "ok" : "bad"}">${i + 1}. ${g.ok ? `✓ ${t.isCorrect}` : `✗ ${t.isWrong}`}</h3>
+          ${g.ok ? specs(g.truth) : `<h4>${t.yourAnswer}</h4>${specs(g.picked, g.truth, "wrong")}
+          <h4>${t.correctAnswer}</h4>${specs(g.truth, g.picked, "right")}`}
           <p class="note">Ref. ${g.watch.reference} · ${g.watch.id}</p>
         </div>
       </article>`).join("");
@@ -524,9 +617,15 @@
     else if (e.key === "Enter" && e.target.tagName !== "BUTTON") next();
   });
 
-  $("start-button").disabled = watches.length < QUESTIONS;
-  $("start-note").textContent = watches.length
-    ? `${watches.length} watches in the collection.` : "Could not load watches.js.";
+  $("start-button").disabled = !watches.length;
+  $("less").addEventListener("click", () => setCount(Number($("count").value) - STEP));
+  $("more").addEventListener("click", () => setCount(Number($("count").value) + STEP));
+  $("count").addEventListener("change", () => setCount($("count").value));
+  $("count").addEventListener("keydown", e => { if (e.key === "Enter" && watches.length) start(); });
+  $("lang-en").addEventListener("click", () => setLanguage("en"));
+  $("lang-da").addEventListener("click", () => setLanguage("da"));
+  $("count").value = load("count") ?? "";
+  setLanguage(load("lang"));
 </script>
 </body>
 </html>

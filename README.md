@@ -1,6 +1,10 @@
 # watch-quiz
 
-Rolex quiz: 20 random watches, 6 answers each, result at the end. Open `index.html` in a browser.
+Rolex quiz in English or Danish: 1–200 random watches, 6 answers each, result at the end. Open `index.html` in a browser.
+
+The start page sets the number of questions (1–200, default 10, buttons step by 10) and the language
+(English or Dansk). Danish wording for the app is in `index.html` (`TEXT`), for the watch data in `da.js`.
+Add a line to `da.js` when a watch gets a new material, bezel, strap or dial text.
 
 ## Data
 
