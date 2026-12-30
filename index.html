@@ -145,8 +145,8 @@
   @media (min-width: 480px) { .photo { padding: 12px; } }
   .photo img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: contain; }
   @media (max-width: 819px) { .photo img { max-height: 46vh; } }
-  .bar { height: 3px; background: var(--line); margin: -8px 0 20px; }
-  .bar div { height: 100%; background: var(--gold); transition: width .2s; }
+  #explain { margin: 4px 0 10px; padding: 14px 16px; border-left: 3px solid var(--loss); background: #f8e3e1; font-size: .9rem; line-height: 1.5; }
+  #explain ul { margin: 6px 0 0 18px; }
   /* answer options reuse the button frame, with normal text inside */
   button.option { display: block; text-align: left; text-transform: none; letter-spacing: 0; font: 400 .9rem/1.5 var(--sans); color: var(--ink); border-color: var(--line); margin: 0 0 12px; background: #fff; }
   button.option:hover { background: #fff; color: var(--ink); border-color: var(--gold); }
@@ -219,8 +219,8 @@
   <div class="card photo"><img id="photo" class="zoomable" width="800" height="1180" alt="The watch to identify. Press Enter to zoom." tabindex="0" title="Click to zoom"></div>
   <section class="card">
     <h2 tabindex="-1"><span id="question"></span><span id="tally" aria-live="polite"></span></h2>
-    <div class="bar"><div id="progress"></div></div>
     <div id="options" role="group" aria-labelledby="question"></div>
+    <div id="explain" aria-live="polite" hidden></div>
     <button type="button" class="primary" id="next" disabled>Next</button>
     <button type="button" id="quit">Quit quiz</button>
     <p class="sr-only" id="verdict" aria-live="assertive"></p>
@@ -282,6 +282,46 @@
     ["Dial", a.dial],
   ];
 
+  // Case sizes each model has been made in, used to explain a wrong size.
+  const SIZES = {
+    "1908": "39 mm",
+    "Air-King": "34 or 40 mm",
+    "Cosmograph Daytona": "40 mm (about 36–38 mm for vintage hand-wound models)",
+    "Datejust": "26, 28, 31, 34, 36 or 41 mm",
+    "Day-Date": "36, 40 or 41 mm",
+    "Deepsea": "44 mm",
+    "Deepsea Challenge": "50 mm",
+    "Explorer": "36, 39 or 40 mm",
+    "Explorer II": "40 or 42 mm",
+    "GMT-Master II": "40 mm",
+    "Lady-Datejust": "26 or 28 mm",
+    "Land-Dweller": "36 or 40 mm",
+    "Milgauss": "38 or 40 mm",
+    "Oyster Perpetual": "24, 26, 28, 31, 34, 36, 39 or 41 mm",
+    "Sea-Dweller": "40 or 43 mm",
+    "Sky-Dweller": "42 mm",
+    "Submariner": "40 or 41 mm (about 37–38 mm in the 1950s)",
+    "Submariner Date": "40 or 41 mm",
+    "Yacht-Master": "29, 35, 37, 40 or 42 mm",
+    "Yacht-Master II": "44 mm",
+  };
+
+  // One sentence for every detail of the chosen answer that is wrong.
+  function explain(picked, truth) {
+    const size = a => a.caseType.match(/\d+ mm/)[0];
+    const texts = [];
+    if (picked.name !== truth.name) texts.push(`The model is ${truth.name}, not ${picked.name}.`);
+    if (picked.nickname !== truth.nickname) texts.push(`The nickname is ${truth.nickname}, not ${picked.nickname}.`);
+    if (picked.caseType !== truth.caseType) texts.push(
+      `${truth.name} case sizes can only be ${SIZES[truth.name]}, so ${size(picked)} does not exist. This one is ${size(truth)}.`);
+    if (picked.caseMaterial !== truth.caseMaterial) texts.push(`The material is ${truth.caseMaterial}, not ${picked.caseMaterial}.`);
+    if (picked.bezel !== truth.bezel) texts.push(`The bezel is “${truth.bezel}”, not “${picked.bezel}”.`);
+    if (picked.strapType !== truth.strapType) texts.push(`The strap is ${truth.strapType}, not ${picked.strapType}.`);
+    if (picked.strapMaterial !== truth.strapMaterial) texts.push(`The strap material is ${truth.strapMaterial}, not ${picked.strapMaterial}.`);
+    if (picked.dial !== truth.dial) texts.push(`The dial is ${truth.dial}, not ${picked.dial}.`);
+    return texts;
+  }
+
   // With `truth` given, the values that differ from it are marked.
   function specs(answer, truth, mark) {
     const correct = truth && lines(truth);
@@ -309,7 +349,7 @@
     $("question").textContent = `Watch ${index + 1} of ${round.length}`;
     $("tally").textContent = `Correct: ${score()}`;
     $("verdict").textContent = "";
-    $("progress").style.width = `${index / round.length * 100}%`;
+    $("explain").hidden = true;
     $("options").innerHTML = answers.map((a, i) =>
       `<button type="button" class="option" data-i="${i}">${specs(a)}</button>`).join("");
     $("next").disabled = true;
@@ -340,9 +380,12 @@
     });
     $("tally").textContent = `Correct: ${score()}`;
     $("verdict").textContent = picked.correct ? "Correct" : "Wrong, the correct answer is highlighted";
-    $("progress").style.width = `${(index + 1) / round.length * 100}%`;
+    $("explain").hidden = picked.correct;
+    $("explain").innerHTML = picked.correct ? "" :
+      `<b>What was wrong</b><ul>${explain(picked, truth).map(text => `<li>${text}</li>`).join("")}</ul>`;
     $("next").disabled = false;
     $("next").focus({ preventScroll: true });
+    if (!picked.correct) $("next").scrollIntoView?.({ block: "nearest" });
   }
 
   function next() {

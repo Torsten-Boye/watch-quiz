@@ -29,6 +29,33 @@ for w in W:
     line[w['name']].append(w)
 
 
+# Case sizes (mm) that Rolex has never made for the model, used for wrong answers. A photo
+# rarely shows the size, so a wrong size must not be one the watch could really have.
+# The lists stay clear of every discontinued and vintage size.
+NEVER_MADE = {
+    '1908': [36, 42],
+    'Air-King': [38, 42, 44],
+    'Cosmograph Daytona': [34, 42, 44],
+    'Datejust': [33, 38, 39, 44],
+    'Day-Date': [33, 38, 44],
+    'Deepsea': [40, 48],
+    'Deepsea Challenge': [46, 54],
+    'Explorer': [34, 42, 44],
+    'Explorer II': [36, 38, 44],
+    'GMT-Master II': [36, 42, 44],
+    'Lady-Datejust': [33, 34, 36],
+    'Land-Dweller': [38, 42, 44],
+    'Milgauss': [36, 42, 44],
+    'Oyster Perpetual': [33, 38, 44],
+    'Sea-Dweller': [36, 38, 46],
+    'Sky-Dweller': [36, 38, 44],
+    'Submariner': [34, 44],
+    'Submariner Date': [34, 44],
+    'Yacht-Master': [33, 39, 44, 46],
+    'Yacht-Master II': [40, 42, 48],
+}
+
+
 def mm(w):
     return int(re.search(r'(\d+) mm', w['caseType'])[1])
 
@@ -69,8 +96,8 @@ def alternative(rng, w, field, wide=False):
     """One wrong value that is believable for this model, or None."""
     if field == 'name':  # only models that really come in this size
         options = sorted({x['name'] for x in W if x['caseType'] == w['caseType'] and x['name'] != w['name']})
-    elif field == 'caseType':  # only sizes that exist for this model
-        options = sorted({x['caseType'] for x in line[w['name']]} - {w['caseType']})
+    elif field == 'caseType':  # only sizes this model was never made in
+        options = [w['caseType'].replace(f'{mm(w)} mm', f'{size} mm') for size in NEVER_MADE[w['name']]]
     else:
         near = [x for x in W if abs(mm(x) - mm(w)) <= 5]
         tiers = [line[w['name']]]

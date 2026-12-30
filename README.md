@@ -15,14 +15,20 @@ Rolex quiz: 20 random watches, 6 answers each, result at the end. Open `index.ht
 
 | Watches | Source |
 |---|---|
-| 1–100 | betteridge.com (Official Rolex Jeweler), collected 30 December 2026 |
-| 101–200 | kingsignwatch.com (Official Rolex Retailer), swisswatchexpo.com and, for the Kermit, bobswatches.com (pre-owned dealers), collected 30 December 2026 |
+| 1–100 | mostly betteridge.com (Official Rolex Jeweler) |
+| 101–200 | kingsignwatch.com (Official Rolex Retailer), swisswatchexpo.com and, for the Kermit, bobswatches.com (pre-owned dealers) |
+| 18 replacements | kingsignwatch.com and betteridge.com |
+
+Each watch's `source` field names its page. Collected and checked 30 December 2026. Data was compared with other
+official retailers (kingsignwatch.com, betteridge.com, benbridge.com) or a second dealer (bobswatches.com) where
+they list the same watch. It has not been checked against rolex.com, which refuses automated access.
 
 - `strapMaterialSource` shows whether the strap material was listed on the page or derived
   (metal bracelets from the case material, Oysterflex from its design).
 - For pre-owned watches the dealers' descriptions were shortened by hand. "Aluminium insert" on
   older bezels is general Rolex knowledge, not taken from the listing.
 - `nickname` is collector slang, not a Rolex name; it is `null` when a watch has no common one.
-- All images were reviewed against their data. `watch79` and `watch95` are pictured on Oysterflex although
-  the source page lists a metal bracelet; the data follows the image.
+- All images were reviewed against their data.
+- Wrong answers only use case sizes the model was never made in (`NEVER_MADE` in `make_answers.py`). The app's
+  explanations list the real sizes (`SIZES` in `index.html`). Keep the two in step.
 - The images belong to Rolex and the dealers. Keep this private unless you have permission to publish them.
