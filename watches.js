@@ -81,7 +81,11 @@ window.WATCHES = [
     "dial": "Intense white",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 324500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch2",
@@ -164,7 +168,11 @@ window.WATCHES = [
     "dial": "Intense white",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 215800,
+  "usedPrice": 171000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch3",
@@ -247,7 +255,11 @@ window.WATCHES = [
     "dial": "Intense white",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 306000,
+  "usedPrice": 171000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch4",
@@ -330,7 +342,11 @@ window.WATCHES = [
     "dial": "Bronze",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 60900,
+  "usedPrice": 70500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch5",
@@ -413,7 +429,11 @@ window.WATCHES = [
     "dial": "White, black counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 125800,
+  "usedPrice": 200000,
+  "usedPriceSource": "median of 1 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch6",
@@ -496,7 +516,11 @@ window.WATCHES = [
     "dial": "Black, golden counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 183100,
+  "usedPrice": 193000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch7",
@@ -579,7 +603,11 @@ window.WATCHES = [
     "dial": "Bright green and golden",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 442000,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch8",
@@ -662,7 +690,11 @@ window.WATCHES = [
     "dial": "Ice blue, chestnut brown counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 631000,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch9",
@@ -745,7 +777,11 @@ window.WATCHES = [
     "dial": "Intense black and champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 318700,
+  "usedPrice": 439000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch10",
@@ -828,7 +864,11 @@ window.WATCHES = [
     "dial": "Turquoise blue and black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 318700,
+  "usedPrice": 439000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch11",
@@ -911,7 +951,11 @@ window.WATCHES = [
     "dial": "Silver",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 59500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch12",
@@ -994,7 +1038,11 @@ window.WATCHES = [
     "dial": "Mint green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 59500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch13",
@@ -1077,7 +1125,11 @@ window.WATCHES = [
     "dial": "Silver set with diamonds",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 114200,
+  "usedPrice": 108500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch14",
@@ -1160,7 +1212,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch15",
@@ -1243,7 +1299,11 @@ window.WATCHES = [
     "dial": "Dark grey set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 97000,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch16",
@@ -1326,7 +1386,11 @@ window.WATCHES = [
     "dial": "Silver",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 60800,
+  "usedPrice": 47000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch17",
@@ -1409,7 +1473,11 @@ window.WATCHES = [
     "dial": "Rosé-colour set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 47000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch18",
@@ -1492,7 +1560,11 @@ window.WATCHES = [
     "dial": "Bright blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 102000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch19",
@@ -1575,7 +1647,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 87000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch20",
@@ -1658,7 +1734,11 @@ window.WATCHES = [
     "dial": "Slate with green Roman numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 66600,
+  "usedPrice": 78000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch21",
@@ -1741,7 +1821,11 @@ window.WATCHES = [
     "dial": "Green ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 78000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch22",
@@ -1824,7 +1908,11 @@ window.WATCHES = [
     "dial": "Sundust",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 115000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch23",
@@ -1907,7 +1995,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 90500,
+  "usedPriceSource": "median of 10 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch24",
@@ -1990,7 +2082,11 @@ window.WATCHES = [
     "dial": "Green ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 394300,
+  "usedPrice": 336500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch25",
@@ -2073,7 +2169,11 @@ window.WATCHES = [
     "dial": "Brown ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 336500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch26",
@@ -2156,7 +2256,11 @@ window.WATCHES = [
     "dial": "Ice blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 478500,
+  "usedPrice": 451000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch27",
@@ -2239,7 +2343,11 @@ window.WATCHES = [
     "dial": "Bright blue set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch28",
@@ -2322,7 +2430,11 @@ window.WATCHES = [
     "dial": "Blue-green set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch29",
@@ -2405,7 +2517,11 @@ window.WATCHES = [
     "dial": "Champagne-colour set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch30",
@@ -2488,7 +2604,11 @@ window.WATCHES = [
     "dial": "Pink set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 771800,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch31",
@@ -2571,7 +2691,11 @@ window.WATCHES = [
     "dial": "Slate ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 405000,
+  "usedPrice": 470000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch32",
@@ -2654,7 +2778,11 @@ window.WATCHES = [
     "dial": "Slate ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 187500,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch33",
@@ -2737,7 +2865,11 @@ window.WATCHES = [
     "dial": "Diamond-paved",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch34",
@@ -2820,7 +2952,11 @@ window.WATCHES = [
     "dial": "Olive-green",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 405000,
+  "usedPrice": 321000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch35",
@@ -2903,7 +3039,11 @@ window.WATCHES = [
     "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 448600,
+  "usedPrice": 321000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch36",
@@ -2986,7 +3126,11 @@ window.WATCHES = [
     "dial": "Silver set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch37",
@@ -3069,7 +3213,11 @@ window.WATCHES = [
     "dial": "D-blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 118350,
+  "usedPrice": 106000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch38",
@@ -3152,7 +3300,11 @@ window.WATCHES = [
     "dial": "Blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 508000,
+  "usedPrice": 428500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch39",
@@ -3235,7 +3387,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 216900,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch40",
@@ -3318,7 +3474,11 @@ window.WATCHES = [
     "dial": "Black, golden counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 193000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch41",
@@ -3401,7 +3561,11 @@ window.WATCHES = [
     "dial": "Pistachio",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 108900,
+  "usedPrice": 80500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch42",
@@ -3484,7 +3648,11 @@ window.WATCHES = [
     "dial": "Bronze",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 62500,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch43",
@@ -3567,7 +3735,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 79400,
+  "usedPrice": 74500,
+  "usedPriceSource": "median of 1 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch44",
@@ -3650,7 +3822,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 88000,
+  "usedPrice": 116500,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch45",
@@ -3733,7 +3909,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 89600,
+  "usedPrice": 136000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch46",
@@ -3816,7 +3996,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 150000,
+  "usedPrice": 135000,
+  "usedPriceSource": "median of 7 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch47",
@@ -3899,7 +4083,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 379500,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch48",
@@ -3982,7 +4170,11 @@ window.WATCHES = [
     "dial": "Meteorite",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 396600,
+  "usedPrice": 321000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch49",
@@ -4065,7 +4257,11 @@ window.WATCHES = [
     "dial": "Chocolate set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 405100,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch50",
@@ -4148,7 +4344,11 @@ window.WATCHES = [
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch51",
@@ -4231,7 +4431,11 @@ window.WATCHES = [
     "dial": "Pink",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 58400,
+  "usedPrice": 58000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch52",
@@ -4314,7 +4518,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 115100,
+  "usedPrice": 61500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch53",
@@ -4397,7 +4605,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 68200,
+  "usedPrice": 46500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch54",
@@ -4480,7 +4692,11 @@ window.WATCHES = [
     "dial": "Silver set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 171400,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch55",
@@ -4563,7 +4779,11 @@ window.WATCHES = [
     "dial": "White, golden counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch56",
@@ -4646,7 +4866,11 @@ window.WATCHES = [
     "dial": "Golden set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 428100,
+  "usedPrice": 429500,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch57",
@@ -4729,7 +4953,11 @@ window.WATCHES = [
     "dial": "White and black mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 372000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch58",
@@ -4812,7 +5040,11 @@ window.WATCHES = [
     "dial": "Ice blue, chestnut brown counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch59",
@@ -4895,7 +5127,11 @@ window.WATCHES = [
     "dial": "Green ceramic",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 409400,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch60",
@@ -4978,7 +5214,11 @@ window.WATCHES = [
     "dial": "Intense white, honeycomb motif",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 122500,
+  "usedPrice": 169500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch61",
@@ -5061,7 +5301,11 @@ window.WATCHES = [
     "dial": "Ice blue, honeycomb motif set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 404500,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch62",
@@ -5144,7 +5388,11 @@ window.WATCHES = [
     "dial": "Intense white, honeycomb motif",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 510000,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch63",
@@ -5227,7 +5475,11 @@ window.WATCHES = [
     "dial": "Intense white, honeycomb motif set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch64",
@@ -5310,7 +5562,11 @@ window.WATCHES = [
     "dial": "Ice blue, honeycomb motif set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch65",
@@ -5393,7 +5649,11 @@ window.WATCHES = [
     "dial": "Bright black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 88800,
+  "usedPrice": 90500,
+  "usedPriceSource": "median of 10 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch66",
@@ -5476,7 +5736,11 @@ window.WATCHES = [
     "dial": "Candy pink",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 46000,
+  "usedPrice": 50500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch67",
@@ -5559,7 +5823,11 @@ window.WATCHES = [
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch68",
@@ -5642,7 +5910,11 @@ window.WATCHES = [
     "dial": "Bright black set with diamonds",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 142100,
+  "usedPrice": 112500,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch69",
@@ -5725,7 +5997,11 @@ window.WATCHES = [
     "dial": "Pistachio",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 59500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch70",
@@ -5808,7 +6084,11 @@ window.WATCHES = [
     "dial": "Beige",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 59500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch71",
@@ -5891,7 +6171,11 @@ window.WATCHES = [
     "dial": "Lavender",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 74500,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch72",
@@ -5974,7 +6258,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 74500,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch73",
@@ -6057,7 +6345,11 @@ window.WATCHES = [
     "dial": "Silver",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 50200,
+  "usedPrice": 62000,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch74",
@@ -6140,7 +6432,11 @@ window.WATCHES = [
     "dial": "Slate set with diamonds",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 104400,
+  "usedPrice": 90500,
+  "usedPriceSource": "median of 10 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch75",
@@ -6223,7 +6519,11 @@ window.WATCHES = [
     "dial": "Blue-green set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 771800,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch76",
@@ -6306,7 +6606,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 52600,
+  "usedPrice": 85500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch77",
@@ -6389,7 +6693,11 @@ window.WATCHES = [
     "dial": "Intense black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 108500,
+  "usedPrice": 82000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch78",
@@ -6472,7 +6780,11 @@ window.WATCHES = [
     "dial": "Intense black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 167700,
+  "usedPrice": 127000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch79",
@@ -6555,7 +6867,11 @@ window.WATCHES = [
     "dial": "Intense white",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 398900,
+  "usedPrice": 314500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch80",
@@ -6638,7 +6954,11 @@ window.WATCHES = [
     "dial": "Bright black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 398900,
+  "usedPrice": 282000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch81",
@@ -6721,7 +7041,11 @@ window.WATCHES = [
     "dial": "Intense white",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 169000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch82",
@@ -6804,7 +7128,11 @@ window.WATCHES = [
     "dial": "Bright black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 132500,
+  "usedPrice": 152500,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch83",
@@ -6887,7 +7215,11 @@ window.WATCHES = [
     "dial": "Slate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 405500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch84",
@@ -6970,7 +7302,11 @@ window.WATCHES = [
     "dial": "Blue-green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 405500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch85",
@@ -7053,7 +7389,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 75300,
+  "usedPrice": 84000,
+  "usedPriceSource": "median of 7 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch86",
@@ -7136,7 +7476,11 @@ window.WATCHES = [
     "dial": "Royal blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 84700,
+  "usedPrice": 92000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch87",
@@ -7219,7 +7563,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 88800,
+  "usedPrice": 99000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch88",
@@ -7302,7 +7650,11 @@ window.WATCHES = [
     "dial": "Royal blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 145100,
+  "usedPrice": 113000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch89",
@@ -7385,7 +7737,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 145100,
+  "usedPrice": 113000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch90",
@@ -7468,7 +7824,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 381000,
+  "usedPrice": 317500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch91",
@@ -7551,7 +7911,11 @@ window.WATCHES = [
     "dial": "Royal blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch92",
@@ -7634,7 +7998,11 @@ window.WATCHES = [
     "dial": "Chocolate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 132800,
+  "usedPrice": 103000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch93",
@@ -7717,7 +8085,11 @@ window.WATCHES = [
     "dial": "Champagne-colour set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 580800,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch94",
@@ -7800,7 +8172,11 @@ window.WATCHES = [
     "dial": "Bright green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 458500,
+  "usedPrice": 381000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch95",
@@ -7883,7 +8259,11 @@ window.WATCHES = [
     "dial": "Diamond-paved",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 362300,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch96",
@@ -7966,7 +8346,11 @@ window.WATCHES = [
     "dial": "Chocolate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 147500,
+  "usedPrice": 108500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch97",
@@ -8049,7 +8433,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 98600,
+  "usedPrice": 100500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch98",
@@ -8132,7 +8520,11 @@ window.WATCHES = [
     "dial": "Intense black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 120000,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch99",
@@ -8215,7 +8607,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 151300,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch100",
@@ -8298,7 +8694,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 453500,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch101",
@@ -8381,7 +8781,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 199000,
+  "usedPriceSource": "median of 7 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch102",
@@ -8464,7 +8868,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 142500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch103",
@@ -8547,7 +8955,11 @@ window.WATCHES = [
     "dial": "Chocolate with Arabic numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 317500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch104",
@@ -8630,7 +9042,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 335500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch105",
@@ -8713,7 +9129,11 @@ window.WATCHES = [
     "dial": "Black and champagne-colour",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 368000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch106",
@@ -8796,7 +9216,11 @@ window.WATCHES = [
     "dial": "Meteorite with Roman numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 395000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch107",
@@ -8879,7 +9303,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 240000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch108",
@@ -8962,7 +9390,11 @@ window.WATCHES = [
     "dial": "Champagne-colour and black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 309000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch109",
@@ -9045,7 +9477,11 @@ window.WATCHES = [
     "dial": "White, golden counter rings",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 160000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch110",
@@ -9128,7 +9564,11 @@ window.WATCHES = [
     "dial": "Bright black and steel",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 160000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch111",
@@ -9211,7 +9651,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 125000,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch112",
@@ -9294,7 +9738,11 @@ window.WATCHES = [
     "dial": "Silver and black with Arabic numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 125000,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch113",
@@ -9377,7 +9825,11 @@ window.WATCHES = [
     "dial": "Bright green and golden",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 412500,
+  "usedPrice": 429500,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch114",
@@ -9460,7 +9912,11 @@ window.WATCHES = [
     "dial": "Bright black and steel",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 442000,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch115",
@@ -9543,7 +9999,11 @@ window.WATCHES = [
     "dial": "Sundust and bright black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 334500,
+  "usedPrice": 363500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch116",
@@ -9626,7 +10086,11 @@ window.WATCHES = [
     "dial": "White and black mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 600500,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch117",
@@ -9709,7 +10173,11 @@ window.WATCHES = [
     "dial": "Sundust",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 59200,
+  "usedPrice": 59500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch118",
@@ -9792,7 +10260,11 @@ window.WATCHES = [
     "dial": "Slate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 106100,
+  "usedPrice": 93500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch119",
@@ -9875,7 +10347,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 88000,
+  "usedPrice": 136000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch120",
@@ -9958,7 +10434,11 @@ window.WATCHES = [
     "dial": "Bright black set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 423100,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch121",
@@ -10041,7 +10521,11 @@ window.WATCHES = [
     "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 139700,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch122",
@@ -10124,7 +10608,11 @@ window.WATCHES = [
     "dial": "Golden set with diamonds",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch123",
@@ -10207,7 +10695,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 78000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch124",
@@ -10290,7 +10782,11 @@ window.WATCHES = [
     "dial": "Silver",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 75000,
+  "usedPriceSource": "median of 11 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch125",
@@ -10373,7 +10869,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 69000,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch126",
@@ -10456,7 +10956,11 @@ window.WATCHES = [
     "dial": "Silver",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 42500,
+  "usedPriceSource": "median of 4 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch127",
@@ -10539,7 +11043,11 @@ window.WATCHES = [
     "dial": "Slate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 53000,
+  "usedPriceSource": "median of 20 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch128",
@@ -10622,7 +11130,11 @@ window.WATCHES = [
     "dial": "Olive-green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 112200,
+  "usedPrice": 87000,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch129",
@@ -10705,7 +11217,11 @@ window.WATCHES = [
     "dial": "Bright black set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 131100,
+  "usedPrice": 74000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch130",
@@ -10788,7 +11304,11 @@ window.WATCHES = [
     "dial": "Chocolate set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 136900,
+  "usedPrice": 74000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch131",
@@ -10871,7 +11391,11 @@ window.WATCHES = [
     "dial": "Mint green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 75700,
+  "usedPrice": 86000,
+  "usedPriceSource": "median of 7 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch132",
@@ -10954,7 +11478,11 @@ window.WATCHES = [
     "dial": "Bright black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 95400,
+  "usedPrice": 86000,
+  "usedPriceSource": "median of 7 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch133",
@@ -11037,7 +11565,11 @@ window.WATCHES = [
     "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 158100,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch134",
@@ -11120,7 +11652,11 @@ window.WATCHES = [
     "dial": "Slate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 78000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch135",
@@ -11203,7 +11739,11 @@ window.WATCHES = [
     "dial": "Sundust",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 98500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch136",
@@ -11286,7 +11826,11 @@ window.WATCHES = [
     "dial": "Slate with green Roman numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 112500,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch137",
@@ -11369,7 +11913,11 @@ window.WATCHES = [
     "dial": "Bright blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 66600,
+  "usedPrice": 78000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch138",
@@ -11452,7 +12000,11 @@ window.WATCHES = [
     "dial": "Sundust set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 146300,
+  "usedPrice": 115000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch139",
@@ -11535,7 +12087,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 132300,
+  "usedPrice": 112500,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch140",
@@ -11618,7 +12174,11 @@ window.WATCHES = [
     "dial": "Slate with green Roman numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 126500,
+  "usedPrice": 112500,
+  "usedPriceSource": "median of 2 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch141",
@@ -11701,7 +12261,11 @@ window.WATCHES = [
     "dial": "Slate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 88800,
+  "usedPrice": 90500,
+  "usedPriceSource": "median of 10 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch142",
@@ -11784,7 +12348,11 @@ window.WATCHES = [
     "dial": "Green ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 87100,
+  "usedPrice": 90500,
+  "usedPriceSource": "median of 10 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch143",
@@ -11867,7 +12435,11 @@ window.WATCHES = [
     "dial": "Ice blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 342500,
+  "usedPrice": 420500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch144",
@@ -11950,7 +12522,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch145",
@@ -12033,7 +12609,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 376500,
+  "usedPrice": 205000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch146",
@@ -12116,7 +12696,11 @@ window.WATCHES = [
     "dial": "Green ombré",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 376500,
+  "usedPrice": 205000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch147",
@@ -12199,7 +12783,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 53000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch148",
@@ -12282,7 +12870,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 60000,
+  "usedPriceSource": "median of 11 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch149",
@@ -12365,7 +12957,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 60000,
+  "usedPriceSource": "median of 11 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch150",
@@ -12448,7 +13044,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 74500,
+  "usedPriceSource": "median of 1 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch151",
@@ -12531,7 +13131,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 91000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch152",
@@ -12614,7 +13218,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 100500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch153",
@@ -12697,7 +13305,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 326500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch154",
@@ -12780,7 +13392,11 @@ window.WATCHES = [
     "dial": "Bronze",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 152500,
+  "usedPriceSource": "median of 12 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch155",
@@ -12863,7 +13479,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 118000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch156",
@@ -12946,7 +13566,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 86000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch157",
@@ -13029,7 +13653,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 86000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch158",
@@ -13112,7 +13740,11 @@ window.WATCHES = [
     "dial": "Bronze",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 100500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch159",
@@ -13195,7 +13827,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 85000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch160",
@@ -13278,7 +13914,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 116500,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch161",
@@ -13361,7 +14001,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 152500,
+  "usedPrice": 155000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch162",
@@ -13444,7 +14088,11 @@ window.WATCHES = [
     "dial": "Tiger iron",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 429900,
+  "usedPrice": 292000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch163",
@@ -13527,7 +14175,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 92100,
+  "usedPrice": 118000,
+  "usedPriceSource": "median of 5 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch164",
@@ -13610,7 +14262,11 @@ window.WATCHES = [
     "dial": "White",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 112600,
+  "usedPrice": 68500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch165",
@@ -13693,7 +14349,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 80000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch166",
@@ -13776,7 +14436,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 108500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch167",
@@ -13859,7 +14523,11 @@ window.WATCHES = [
     "dial": "Green stone",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 236100,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch168",
@@ -13942,7 +14610,11 @@ window.WATCHES = [
     "dial": "Blue-green set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 370500,
+  "usedPrice": 280000,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch169",
@@ -14025,7 +14697,11 @@ window.WATCHES = [
     "dial": "Pink set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 138100,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch170",
@@ -14108,7 +14784,11 @@ window.WATCHES = [
     "dial": "Blue stone",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 298700,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch171",
@@ -14191,7 +14871,11 @@ window.WATCHES = [
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 277100,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch172",
@@ -14274,7 +14958,11 @@ window.WATCHES = [
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 62000,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch173",
@@ -14357,7 +15045,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 50200,
+  "usedPrice": 62000,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch174",
@@ -14440,7 +15132,11 @@ window.WATCHES = [
     "dial": "Multicoloured, Jubilee motif",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 50200,
+  "usedPrice": 62000,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch175",
@@ -14523,7 +15219,11 @@ window.WATCHES = [
     "dial": "Pistachio",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 65500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch176",
@@ -14606,7 +15306,11 @@ window.WATCHES = [
     "dial": "Slate with green Roman numerals",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 135600,
+  "usedPrice": 115000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch177",
@@ -14689,7 +15393,11 @@ window.WATCHES = [
     "dial": "Slate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 71900,
+  "usedPrice": null,
+  "usedPriceSource": null,
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch178",
@@ -14772,7 +15480,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 95000,
+  "usedPriceSource": "median of 8 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch179",
@@ -14855,7 +15567,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 61000,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch180",
@@ -14938,7 +15654,11 @@ window.WATCHES = [
     "dial": "Intense white",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 150000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch181",
@@ -15021,7 +15741,11 @@ window.WATCHES = [
     "dial": "Blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 125500,
+  "usedPriceSource": "median of 8 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch182",
@@ -15104,7 +15828,11 @@ window.WATCHES = [
     "dial": "Champagne-colour",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 179700,
+  "usedPrice": 169000,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch183",
@@ -15187,7 +15915,11 @@ window.WATCHES = [
     "dial": "Blue-green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 485500,
+  "usedPrice": 405500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch184",
@@ -15270,7 +16002,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 77500,
+  "usedPriceSource": "median of 6 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch185",
@@ -15353,7 +16089,11 @@ window.WATCHES = [
     "dial": "Sundust set with diamonds",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 72000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch186",
@@ -15436,7 +16176,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 93500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch187",
@@ -15519,7 +16263,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 127000,
+  "usedPriceSource": "median of 3 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch188",
@@ -15602,7 +16350,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 104500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch189",
@@ -15685,7 +16437,11 @@ window.WATCHES = [
     "dial": "Blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 108500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch190",
@@ -15768,7 +16524,11 @@ window.WATCHES = [
     "dial": "Blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 260000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch191",
@@ -15851,7 +16611,11 @@ window.WATCHES = [
     "dial": "Green",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 306000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch192",
@@ -15934,7 +16698,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 67000,
+  "usedPriceSource": "median of 13 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch193",
@@ -16017,7 +16785,11 @@ window.WATCHES = [
     "dial": "Royal blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 95000,
+  "usedPriceSource": "median of 8 used listings at Danish dealers (finduret.dk)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch194",
@@ -16100,7 +16872,11 @@ window.WATCHES = [
     "dial": "Blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 95000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch195",
@@ -16183,7 +16959,11 @@ window.WATCHES = [
     "dial": "Royal blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 92500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch196",
@@ -16266,7 +17046,11 @@ window.WATCHES = [
     "dial": "Blue",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 225000,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch197",
@@ -16349,7 +17133,11 @@ window.WATCHES = [
     "dial": "Intense black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": null,
+  "usedPrice": 163500,
+  "usedPriceSource": "this pre-owned listing, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch198",
@@ -16432,7 +17220,11 @@ window.WATCHES = [
     "dial": "Intense black",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 281500,
+  "usedPrice": 211500,
+  "usedPriceSource": "US pre-owned listings, 1 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch199",
@@ -16515,7 +17307,11 @@ window.WATCHES = [
     "dial": "Black",
     "correct": true
    }
-  ]
+  ],
+  "newPrice": 284700,
+  "usedPrice": 251500,
+  "usedPriceSource": "US pre-owned listings, 2 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  },
  {
   "id": "watch200",
@@ -16598,6 +17394,10 @@ window.WATCHES = [
     "dial": "Chocolate",
     "correct": false
    }
-  ]
+  ],
+  "newPrice": 298500,
+  "usedPrice": 204500,
+  "usedPriceSource": "US pre-owned listings, 3 (USD converted at 7.0546)",
+  "priceDate": "2026-12-30"
  }
 ];

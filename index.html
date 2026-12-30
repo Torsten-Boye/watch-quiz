@@ -154,6 +154,7 @@
   .specs { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; }
   .specs b { color: var(--muted); font-size: .66rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; line-height: 2.1; }
   .specs i { font-style: normal; }
+  .prices { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--muted); font-weight: 600; }
   .specs i.wrong { color: var(--loss); font-weight: 600; text-decoration: line-through; }
   .specs i.right { color: var(--green-700); font-weight: 600; }
   .review { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px dashed var(--line); }
@@ -289,6 +290,8 @@
       wrongSpoken: "Wrong, the correct answer is highlighted", whatWrong: "What was wrong",
       result: "Result", right: "Correct", wrong: "Wrong", time: "Time", score: "Score", again: "New quiz", answers: "Your answers",
       seconds: (m, s) => `${m} min ${s} s`, close: "Close", zoomIn: "Zoom in", zoomOut: "Zoom out",
+      usedPrice: "Used Price", newPrice: "New price", noPrice: "Not found", priceNote: "Approximate prices, 30 December 2026.",
+      money: n => `${n.toLocaleString("en-GB")} DKK`, about: "approx.",
       photo: "The watch to identify. Press Enter to zoom.", zoomPhoto: "Zoomed watch", zoomHint: "Click to zoom", zoomWatch: n => `Zoom watch ${n}`,
     },
     da: {
@@ -302,6 +305,8 @@
       wrongSpoken: "Forkert, det rigtige svar er markeret", whatWrong: "Det var forkert",
       result: "Resultat", right: "Rigtige", wrong: "Forkerte", time: "Tid", score: "Score", again: "Ny quiz", answers: "Dine svar",
       seconds: (m, s) => `${m} min. ${s} sek.`, close: "Luk", zoomIn: "Zoom ind", zoomOut: "Zoom ud",
+      usedPrice: "Brugtpris", newPrice: "Nypris", noPrice: "Ikke fundet", priceNote: "Cirkapriser pr. 30. december 2026.",
+      money: n => `${n.toLocaleString("da-DK")} kr.`, about: "ca.",
       photo: "Uret, der skal genkendes. Tryk Enter for at zoome.", zoomPhoto: "Forstørret ur", zoomHint: "Klik for at zoome", zoomWatch: n => `Zoom på ur ${n}`,
     },
   };
@@ -390,6 +395,13 @@
       `<b>${label}</b><i class="${correct && correct[i][1] !== value ? mark : ""}">${value}</i>`).join("")}</span>`;
   }
 
+  // Shown with the correct answer. New price only when a Danish Rolex dealer lists the watch.
+  function prices(watch) {
+    const used = watch.usedPrice ? `${t.about} ${t.money(watch.usedPrice)}` : t.noPrice;
+    return `<span class="specs prices"><b>${t.usedPrice}</b><i>${used}</i>` +
+      (watch.newPrice ? `<b>${t.newPrice}</b><i>${t.money(watch.newPrice)}</i>` : "") + `</span>`;
+  }
+
   function show(screen) {
     for (const id of ["start", "quiz", "results"]) $(id).hidden = id !== screen;
     window.scrollTo(0, 0);
@@ -465,7 +477,7 @@
       if (answers[n].correct) {
         button.classList.add("correct");
         button.innerHTML = `<span class="verdict">✓ ${t.correctAnswer}</span>` +
-          (picked.correct ? specs(truth) : specs(truth, picked, "right"));
+          (picked.correct ? specs(truth) : specs(truth, picked, "right")) + prices(round[index].watch);
       } else if (n === i) {
         button.classList.add("incorrect");
         button.innerHTML = `<span class="verdict">✗ ${t.yourAnswer}</span>` + specs(picked, truth, "wrong");
@@ -507,7 +519,8 @@
           <h3 class="${g.ok ? "ok" : "bad"}">${i + 1}. ${g.ok ? `✓ ${t.isCorrect}` : `✗ ${t.isWrong}`}</h3>
           ${g.ok ? specs(g.truth) : `<h4>${t.yourAnswer}</h4>${specs(g.picked, g.truth, "wrong")}
           <h4>${t.correctAnswer}</h4>${specs(g.truth, g.picked, "right")}`}
-          <p class="note">Ref. ${g.watch.reference} · ${g.watch.id}</p>
+          ${prices(g.watch)}
+          <p class="note">Ref. ${g.watch.reference} · ${g.watch.id} · ${t.priceNote}</p>
         </div>
       </article>`).join("");
     show("results");

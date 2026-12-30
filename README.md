@@ -15,6 +15,15 @@ Add a line to `da.js` when a watch gets a new material, bezel, strap or dial tex
 - `make_answers.py`: after editing a watch in `watches.json`, run `python3 make_answers.py`
   to rebuild the answers and `watches.js`.
 
+## Prices
+
+Shown with the correct answer, in DKK, as of 30 December 2026. They do not update by themselves.
+
+- `newPrice`: list price at Knud Pedersen or Bucherer (Danish Rolex dealers); `null` if neither lists the reference.
+- `usedPrice`: approximate, rounded to 500 kr. `usedPriceSource` says where it came from: Danish used listings
+  (finduret.dk), otherwise US pre-owned listings (SwissWatchExpo, Bob's) converted at 7.0546 DKK per USD.
+  US prices exclude Danish VAT and import costs. A figure covers the reference number, so dial variants share it.
+
 ## Sources and limits
 
 | Watches | Source |
