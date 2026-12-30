@@ -30,11 +30,22 @@ window.WATCHES = [
     "name": "1908",
     "nickname": null,
     "caseType": "39 mm",
-    "caseMaterial": "Platinum",
+    "caseMaterial": "Yellow gold",
     "bezel": "Domed and fluted",
-    "strapType": "Settimo",
-    "strapMaterial": "Platinum",
+    "strapType": "Leather strap",
+    "strapMaterial": "Matt brown alligator leather",
     "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "1908",
+    "nickname": null,
+    "caseType": "39 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed and fluted",
+    "strapType": "Leather strap",
+    "strapMaterial": "Matt brown alligator leather",
+    "dial": "Ice blue, rice-grain motif",
     "correct": false
    },
    {
@@ -54,17 +65,6 @@ window.WATCHES = [
     "caseType": "39 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Domed and fluted",
-    "strapType": "Leather strap",
-    "strapMaterial": "Matt brown alligator leather",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "1908",
-    "nickname": null,
-    "caseType": "39 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Domed and fluted",
     "strapType": "Settimo",
     "strapMaterial": "Yellow gold",
     "dial": "Intense white",
@@ -74,11 +74,11 @@ window.WATCHES = [
     "name": "1908",
     "nickname": null,
     "caseType": "39 mm",
-    "caseMaterial": "Yellow gold",
+    "caseMaterial": "Platinum",
     "bezel": "Domed and fluted",
-    "strapType": "Leather strap",
-    "strapMaterial": "Matt brown alligator leather",
-    "dial": "Ice blue, rice-grain motif",
+    "strapType": "Settimo",
+    "strapMaterial": "Platinum",
+    "dial": "Intense white",
     "correct": false
    }
   ]
@@ -102,11 +102,22 @@ window.WATCHES = [
     "name": "1908",
     "nickname": null,
     "caseType": "39 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Domed and fluted",
+    "strapType": "Leather strap",
+    "strapMaterial": "Matt brown alligator leather",
+    "dial": "Ice blue, rice-grain motif",
+    "correct": false
+   },
+   {
+    "name": "1908",
+    "nickname": null,
+    "caseType": "39 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Domed and fluted",
-    "strapType": "Settimo",
-    "strapMaterial": "Yellow gold",
-    "dial": "Intense white",
+    "strapType": "Leather strap",
+    "strapMaterial": "Matt brown alligator leather",
+    "dial": "Ice blue, rice-grain motif",
     "correct": false
    },
    {
@@ -124,10 +135,10 @@ window.WATCHES = [
     "name": "1908",
     "nickname": null,
     "caseType": "39 mm",
-    "caseMaterial": "Platinum",
+    "caseMaterial": "Yellow gold",
     "bezel": "Domed and fluted",
     "strapType": "Settimo",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Yellow gold",
     "dial": "Intense white",
     "correct": false
    },
@@ -137,20 +148,9 @@ window.WATCHES = [
     "caseType": "39 mm",
     "caseMaterial": "Platinum",
     "bezel": "Domed and fluted",
-    "strapType": "Leather strap",
-    "strapMaterial": "Matt brown alligator leather",
-    "dial": "Ice blue, rice-grain motif",
-    "correct": false
-   },
-   {
-    "name": "1908",
-    "nickname": null,
-    "caseType": "39 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Domed and fluted",
-    "strapType": "Leather strap",
-    "strapMaterial": "Matt brown alligator leather",
-    "dial": "Ice blue, rice-grain motif",
+    "strapType": "Settimo",
+    "strapMaterial": "Platinum",
+    "dial": "Intense white",
     "correct": false
    },
    {
@@ -185,43 +185,10 @@ window.WATCHES = [
     "name": "1908",
     "nickname": null,
     "caseType": "39 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Domed and fluted",
-    "strapType": "Settimo",
-    "strapMaterial": "Platinum",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "1908",
-    "nickname": null,
-    "caseType": "39 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Domed and fluted",
-    "strapType": "Leather strap",
-    "strapMaterial": "Matt brown alligator leather",
-    "dial": "Ice blue, rice-grain motif",
-    "correct": false
-   },
-   {
-    "name": "1908",
-    "nickname": null,
-    "caseType": "39 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Domed and fluted",
     "strapType": "Settimo",
     "strapMaterial": "Yellow gold",
-    "dial": "Ice blue, rice-grain motif",
-    "correct": false
-   },
-   {
-    "name": "1908",
-    "nickname": null,
-    "caseType": "39 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Domed and fluted",
-    "strapType": "Leather strap",
-    "strapMaterial": "Matt brown alligator leather",
     "dial": "Ice blue, rice-grain motif",
     "correct": false
    },
@@ -244,7 +211,40 @@ window.WATCHES = [
     "bezel": "Domed and fluted",
     "strapType": "Leather strap",
     "strapMaterial": "Matt brown alligator leather",
+    "dial": "Ice blue, rice-grain motif",
+    "correct": false
+   },
+   {
+    "name": "1908",
+    "nickname": null,
+    "caseType": "39 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Domed and fluted",
+    "strapType": "Leather strap",
+    "strapMaterial": "Matt brown alligator leather",
     "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "1908",
+    "nickname": null,
+    "caseType": "39 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Domed and fluted",
+    "strapType": "Settimo",
+    "strapMaterial": "Platinum",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "1908",
+    "nickname": null,
+    "caseType": "39 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed and fluted",
+    "strapType": "Leather strap",
+    "strapMaterial": "Matt brown alligator leather",
+    "dial": "Ice blue, rice-grain motif",
     "correct": false
    }
   ]
@@ -265,50 +265,6 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Air+King-M126900+0001/p/17305324",
   "answers": [
    {
-    "name": "Day-Date",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Air-King",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Air-King",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Green",
-    "correct": false
-   },
-   {
     "name": "Air-King",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
@@ -320,14 +276,58 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Day-Date",
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Air-King",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Air-King",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Black",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Meteorite with Roman numerals",
     "correct": false
    }
   ]
@@ -349,57 +349,13 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Cosmograph Daytona",
-    "nickname": "Panda",
+    "nickname": "John Mayer",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Yellow gold, engraved tachymetric scale",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": "John Mayer",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Black Cerachrom, tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": "John Mayer",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Yellow gold, engraved tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": "John Mayer",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Yellow gold, engraved tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": "Panda",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Black Cerachrom, tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Chocolate",
     "correct": false
    },
    {
@@ -412,6 +368,50 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "White",
     "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "John Mayer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Panda",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "John Mayer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Panda",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
    }
   ]
  },
@@ -438,28 +438,39 @@ window.WATCHES = [
     "bezel": "Yellow gold, engraved tachymetric scale",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "White",
     "correct": true
    },
    {
-    "name": "Cosmograph Daytona",
+    "name": "Air-King",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Air-King",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Yellow gold, engraved tachymetric scale",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Yellow gold, engraved tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
     "dial": "White",
     "correct": false
    },
@@ -468,32 +479,21 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "bezel": "White gold, engraved tachymetric scale",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Chocolate",
+    "dial": "Black",
     "correct": false
    },
    {
-    "name": "Cosmograph Daytona",
+    "name": "Air-King",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "White gold, engraved tachymetric scale",
     "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Chocolate",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
     "correct": false
    }
   ]
@@ -518,31 +518,9 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
     "dial": "Chocolate",
     "correct": false
    },
@@ -558,25 +536,47 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Explorer",
+    "name": "Cosmograph Daytona",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Intense black and champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
     "bezel": "Everose gold, engraved tachymetric scale",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
+    "strapMaterial": "White gold",
     "dial": "Chocolate",
     "correct": false
    },
    {
-    "name": "Explorer",
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Intense black and champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
+    "bezel": "Steel, engraved tachymetric scale",
     "strapType": "Oyster",
     "strapMaterial": "Everose gold",
-    "dial": "Chocolate",
+    "dial": "Intense black and champagne-colour",
     "correct": false
    }
   ]
@@ -600,17 +600,6 @@ window.WATCHES = [
     "name": "Cosmograph Daytona",
     "nickname": "Platona",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": "Platona",
-    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum",
     "bezel": "Chestnut brown Cerachrom, tachymetric scale",
     "strapType": "Oyster",
@@ -622,10 +611,10 @@ window.WATCHES = [
     "name": "Cosmograph Daytona",
     "nickname": "Paul Newman",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Platinum",
+    "caseMaterial": "Everose gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Ice blue",
     "correct": false
    },
@@ -633,10 +622,10 @@ window.WATCHES = [
     "name": "Cosmograph Daytona",
     "nickname": "Platona",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
+    "caseMaterial": "Everose gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Ice blue",
     "correct": false
    },
@@ -644,10 +633,21 @@ window.WATCHES = [
     "name": "Cosmograph Daytona",
     "nickname": "Paul Newman",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
+    "caseMaterial": "Everose gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Platona",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Ice blue",
     "correct": false
    },
@@ -657,8 +657,8 @@ window.WATCHES = [
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum",
     "bezel": "Chestnut brown Cerachrom, tachymetric scale",
-    "strapType": "Oyster",
-    "strapMaterial": "Platinum",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Ice blue",
     "correct": false
    }
@@ -683,22 +683,11 @@ window.WATCHES = [
     "name": "Cosmograph Daytona",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "Yellow gold",
     "bezel": "Black Cerachrom, tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Intense black and champagne-colour",
     "correct": false
    },
    {
@@ -706,10 +695,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Black Cerachrom, tachymetric scale",
+    "bezel": "Steel, engraved tachymetric scale",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
+    "dial": "Intense black and champagne-colour",
     "correct": false
    },
    {
@@ -724,22 +713,33 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Cosmograph Daytona",
+    "name": "Air-King",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
     "dial": "Intense black and champagne-colour",
     "correct": false
    },
    {
-    "name": "Cosmograph Daytona",
+    "name": "Air-King",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Intense black and champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Air-King",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Intense black and champagne-colour",
@@ -768,9 +768,20 @@ window.WATCHES = [
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "White",
+    "dial": "Turquoise blue and black",
     "correct": false
    },
    {
@@ -788,44 +799,33 @@ window.WATCHES = [
     "name": "Cosmograph Daytona",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Turquoise blue and black",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
+    "caseMaterial": "Yellow gold",
     "bezel": "Black Cerachrom, tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
     "dial": "Turquoise blue and black",
     "correct": false
    },
    {
-    "name": "Cosmograph Daytona",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Cosmograph Daytona",
+    "name": "Day-Date",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Everose gold, engraved tachymetric scale",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "White",
+    "dial": "Meteorite with Roman numerals",
     "correct": false
    }
   ]
@@ -848,9 +848,31 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
+    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Domed, set with diamonds",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Silver",
@@ -859,10 +881,10 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
+    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Jubilee",
+    "bezel": "Domed",
+    "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Silver",
     "correct": false
@@ -881,34 +903,12 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 31 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
+    "dial": "Bright blue",
     "correct": false
    }
   ]
@@ -931,10 +931,32 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
-    "strapType": "Jubilee",
+    "strapType": "President",
     "strapMaterial": "Oystersteel",
     "dial": "Mint green",
     "correct": false
@@ -953,42 +975,20 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "Yellow gold",
-    "dial": "Mint green",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "Yellow gold",
-    "dial": "Mint green",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Domed",
-    "strapType": "Jubilee",
-    "strapMaterial": "Yellow gold",
-    "dial": "Mint green",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
     "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Mint green",
@@ -1012,11 +1012,22 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Datejust-31-M278273+0019/p/17304076",
   "answers": [
    {
-    "name": "Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Silver set with diamonds",
@@ -1027,10 +1038,32 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Champagne-colour",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver set with diamonds",
     "correct": false
    },
    {
@@ -1043,39 +1076,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Silver set with diamonds",
     "correct": true
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Silver set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Fluted",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Champagne-colour",
-    "correct": false
    }
   ]
  },
@@ -1098,6 +1098,28 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Fluted",
     "strapType": "President",
@@ -1109,44 +1131,11 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Smooth",
-    "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Smooth",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Champagne-colour",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Sundust",
     "correct": false
    },
    {
@@ -1154,9 +1143,20 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Smooth",
-    "strapType": "President",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
     "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
     "dial": "Champagne-colour",
     "correct": false
    }
@@ -1182,66 +1182,66 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel, white gold and diamonds",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel, white gold and diamonds",
-    "bezel": "Smooth",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel, white gold and diamonds",
-    "bezel": "Smooth",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel, white gold and diamonds",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Champagne-colour",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel, white gold and diamonds",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel, white gold and diamonds",
     "bezel": "Domed, set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Pink",
     "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pink",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pink",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
    }
   ]
  },
@@ -1261,14 +1261,14 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Datejust-36-M126200+0002/p/17303970",
   "answers": [
    {
-    "name": "Datejust",
+    "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
-    "strapType": "President",
+    "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
-    "dial": "Green ombré",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
@@ -1285,12 +1285,23 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Green ombré",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
@@ -1299,29 +1310,18 @@ window.WATCHES = [
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
-    "strapType": "President",
+    "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Silver",
     "correct": false
    },
    {
-    "name": "Datejust",
+    "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Green ombré",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "President",
     "strapMaterial": "Oystersteel",
     "dial": "Silver",
     "correct": false
@@ -1344,47 +1344,14 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Datejust-36-M126200+0030/p/17305864",
   "answers": [
    {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright blue",
-    "correct": false
-   },
-   {
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright blue",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Olive-green set with diamonds",
     "correct": false
    },
    {
@@ -1393,9 +1360,31 @@ window.WATCHES = [
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
-    "strapType": "Jubilee",
+    "strapType": "President",
     "strapMaterial": "Oystersteel",
     "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Olive-green set with diamonds",
     "correct": false
    },
    {
@@ -1408,6 +1397,17 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Bright blue",
     "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
    }
   ]
  },
@@ -1429,6 +1429,39 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Rosé-colour set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Domed",
@@ -1438,12 +1471,12 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Explorer",
+    "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Domed",
-    "strapType": "Jubilee",
+    "strapType": "President",
     "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Rosé-colour set with diamonds",
     "correct": false
@@ -1454,42 +1487,9 @@ window.WATCHES = [
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Domed",
-    "strapType": "Jubilee",
+    "strapType": "President",
     "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Green ombré",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Domed",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Green ombré",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Green ombré",
+    "dial": "Bright blue",
     "correct": false
    }
   ]
@@ -1513,22 +1513,11 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold",
+    "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Pink",
     "correct": false
    },
    {
@@ -1545,34 +1534,45 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Pink",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
     "correct": false
    },
    {
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold",
+    "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Pink",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 31 mm",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Domed",
-    "strapType": "Oyster",
+    "strapType": "President",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "White",
+    "dial": "Champagne-colour",
     "correct": false
    }
   ]
@@ -1595,44 +1595,11 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
+    "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
+    "bezel": "Domed, set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "White",
     "correct": false
    },
@@ -1650,12 +1617,45 @@ window.WATCHES = [
    {
     "name": "Datejust",
     "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed, set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "White",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
     "correct": false
    }
   ]
@@ -1679,22 +1679,33 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Yellow gold",
     "bezel": "Smooth",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Mint green",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
     "correct": false
    },
    {
-    "name": "Oyster Perpetual",
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Smooth",
-    "strapType": "President",
+    "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
-    "dial": "Green ombré",
+    "dial": "Olive-green set with diamonds",
     "correct": false
    },
    {
@@ -1709,36 +1720,25 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Mint green",
-    "correct": false
-   },
-   {
     "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Mint green",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Green ombré",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Olive-green set with diamonds",
     "correct": false
    }
   ]
@@ -1763,32 +1763,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Smooth",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
     "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Smooth",
-    "strapType": "Jubilee",
+    "strapType": "Oyster",
     "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Bright black",
+    "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    },
    {
@@ -1806,10 +1784,21 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Bright black",
     "correct": false
    },
@@ -1817,11 +1806,22 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Smooth",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    }
   ]
@@ -1845,6 +1845,50 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
     "strapType": "Jubilee",
@@ -1856,55 +1900,11 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Smooth",
     "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
     "correct": false
    }
   ]
@@ -1927,41 +1927,19 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Everose gold",
-    "dial": "Dark grey set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Everose gold",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
     "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "White gold",
+    "strapMaterial": "Everose gold",
     "dial": "Dark grey set with diamonds",
     "correct": false
    },
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "White gold",
@@ -1983,10 +1961,32 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Set with diamonds",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "White gold",
+    "dial": "Rosé-colour set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
     "dial": "Dark grey set with diamonds",
     "correct": false
    }
@@ -2010,6 +2010,17 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
+    "dial": "Pink set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Set with diamonds",
@@ -2021,23 +2032,12 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "Everose gold",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Everose gold",
-    "dial": "White",
+    "dial": "Pink set with diamonds",
     "correct": false
    },
    {
@@ -2048,7 +2048,7 @@ window.WATCHES = [
     "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "Everose gold",
-    "dial": "White",
+    "dial": "Pink set with diamonds",
     "correct": false
    },
    {
@@ -2065,9 +2065,9 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Everose gold",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "Everose gold",
     "dial": "Brown ombré",
@@ -2091,61 +2091,6 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Day+Date-36-M128236+0018/p/17305615",
   "answers": [
    {
-    "name": "Explorer",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Brown ombré",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Brown ombré",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Brown ombré",
-    "correct": false
-   },
-   {
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
@@ -2155,6 +2100,61 @@ window.WATCHES = [
     "strapMaterial": "Platinum",
     "dial": "Ice blue",
     "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": false
    }
   ]
  },
@@ -2176,6 +2176,61 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Yellow gold and diamonds",
     "bezel": "Set with diamonds",
@@ -2183,61 +2238,6 @@ window.WATCHES = [
     "strapMaterial": "Yellow gold",
     "dial": "Dark grey set with diamonds",
     "correct": true
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Dark grey set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Dark grey set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Dark grey set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Dark grey set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Dark grey set with diamonds",
-    "correct": false
    }
   ]
  },
@@ -2259,23 +2259,34 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Yellow gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "Yellow gold",
-    "dial": "Brown ombré",
+    "dial": "Bright blue",
     "correct": false
    },
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
     "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Brown ombré",
+    "strapMaterial": "Everose gold",
+    "dial": "White",
     "correct": false
    },
    {
@@ -2292,11 +2303,11 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Everose gold",
     "dial": "White",
     "correct": false
    },
@@ -2304,22 +2315,11 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Yellow gold",
-    "dial": "Brown ombré",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "White",
+    "strapMaterial": "Everose gold",
+    "dial": "Bright blue",
     "correct": false
    }
   ]
@@ -2340,35 +2340,24 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Day+Date-36-M128399TBR+0027/p/17305706",
   "answers": [
    {
-    "name": "Datejust",
+    "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Bright blue set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "White gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Bright blue set with diamonds",
+    "dial": "Silver set with diamonds",
     "correct": false
    },
    {
-    "name": "Datejust",
+    "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "White gold",
+    "strapMaterial": "Platinum",
     "dial": "Bright blue set with diamonds",
     "correct": false
    },
@@ -2376,11 +2365,11 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Bright blue set with diamonds",
+    "strapMaterial": "Platinum",
+    "dial": "Silver set with diamonds",
     "correct": false
    },
    {
@@ -2397,12 +2386,23 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "White gold",
     "dial": "Bright blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Silver set with diamonds",
     "correct": false
    }
   ]
@@ -2430,17 +2430,17 @@ window.WATCHES = [
     "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Bright blue",
+    "dial": "Pink set with diamonds",
     "correct": false
    },
    {
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "White gold",
+    "strapMaterial": "Platinum",
     "dial": "Pink set with diamonds",
     "correct": false
    },
@@ -2449,10 +2449,21 @@ window.WATCHES = [
     "nickname": "President",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Pink set with diamonds",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
     "correct": false
    },
    {
@@ -2470,22 +2481,11 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold and diamonds",
+    "caseMaterial": "Platinum",
     "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Bright blue",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Bright blue",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
     "correct": false
    }
   ]
@@ -2513,40 +2513,7 @@ window.WATCHES = [
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "Platinum",
-    "dial": "Brown ombré",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
     "dial": "Slate ombré",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Everose gold",
-    "dial": "Slate ombré",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Brown ombré",
     "correct": false
    },
    {
@@ -2563,12 +2530,45 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "Everose gold",
-    "dial": "Brown ombré",
+    "dial": "Slate ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Slate ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Slate ombré",
     "correct": false
    }
   ]
@@ -2592,21 +2592,10 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Everose gold",
     "dial": "Bright blue",
     "correct": false
    },
@@ -2614,22 +2603,11 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Bright blue",
+    "strapMaterial": "Everose gold",
+    "dial": "Silver set with diamonds",
     "correct": false
    },
    {
@@ -2647,11 +2625,33 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "Platinum",
-    "dial": "Ice blue",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Bright blue",
     "correct": false
    }
   ]
@@ -2674,6 +2674,50 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum",
     "bezel": "Fluted",
@@ -2685,56 +2729,12 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "White gold",
+    "strapMaterial": "Everose gold",
     "dial": "Diamond-paved",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "Diamond-paved",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Rosé-colour set with diamonds",
     "correct": false
    }
   ]
@@ -2759,10 +2759,10 @@ window.WATCHES = [
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "White gold",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Olive-green",
+    "dial": "Slate ombré",
     "correct": false
    },
    {
@@ -2773,7 +2773,7 @@ window.WATCHES = [
     "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Bright blue",
+    "dial": "Olive-green",
     "correct": false
    },
    {
@@ -2784,7 +2784,7 @@ window.WATCHES = [
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Bright blue",
+    "dial": "Slate ombré",
     "correct": false
    },
    {
@@ -2792,21 +2792,10 @@ window.WATCHES = [
     "nickname": "President",
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "White gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Bright blue",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
     "bezel": "Set with diamonds",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Olive-green",
+    "dial": "Slate ombré",
     "correct": false
    },
    {
@@ -2819,6 +2808,17 @@ window.WATCHES = [
     "strapMaterial": "White gold",
     "dial": "Olive-green",
     "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "Olive-green",
+    "correct": false
    }
   ]
  },
@@ -2840,34 +2840,23 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "White mother-of-pearl set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "White gold",
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "White mother-of-pearl set with diamonds",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
-    "name": "Land-Dweller",
+    "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Platinum",
-    "dial": "White mother-of-pearl set with diamonds",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
@@ -2885,21 +2874,32 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "White gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
     "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    },
    {
-    "name": "Land-Dweller",
+    "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Everose gold",
     "dial": "White mother-of-pearl set with diamonds",
     "correct": false
    }
@@ -2924,6 +2924,17 @@ window.WATCHES = [
     "name": "Day-Date",
     "nickname": "President",
     "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "White gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "President",
@@ -2934,12 +2945,34 @@ window.WATCHES = [
    {
     "name": "Day-Date",
     "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "Everose gold",
+    "strapMaterial": "White gold",
+    "dial": "Bright blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
     "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue set with diamonds",
     "correct": false
    },
    {
@@ -2950,40 +2983,7 @@ window.WATCHES = [
     "bezel": "Fluted",
     "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Silver set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Silver set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Everose gold",
-    "dial": "Silver set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": "President",
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "Everose gold",
-    "dial": "Silver set with diamonds",
+    "dial": "Bright blue set with diamonds",
     "correct": false
    }
   ]
@@ -3016,7 +3016,18 @@ window.WATCHES = [
    },
    {
     "name": "Deepsea",
-    "nickname": "Wimbledon",
+    "nickname": "Tiffany",
+    "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "D-blue",
+    "correct": false
+   },
+   {
+    "name": "Deepsea",
+    "nickname": "Tiffany",
     "caseType": "Oyster, 44 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
@@ -3030,7 +3041,7 @@ window.WATCHES = [
     "nickname": "James Cameron",
     "caseType": "Oyster, 44 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
     "dial": "D-blue",
@@ -3038,18 +3049,7 @@ window.WATCHES = [
    },
    {
     "name": "Deepsea",
-    "nickname": "Wimbledon",
-    "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "D-blue",
-    "correct": false
-   },
-   {
-    "name": "Deepsea",
-    "nickname": "Wimbledon",
+    "nickname": "Tiffany",
     "caseType": "Oyster, 44 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
@@ -3062,10 +3062,10 @@ window.WATCHES = [
     "name": "Deepsea",
     "nickname": "James Cameron",
     "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "Yellow gold",
     "dial": "D-blue",
     "correct": false
    }
@@ -3090,19 +3090,8 @@ window.WATCHES = [
     "name": "Yacht-Master II",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Blue",
-    "correct": false
-   },
-   {
-    "name": "Deepsea",
-    "nickname": null,
-    "caseType": "Oyster, 44 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Blue",
@@ -3123,10 +3112,10 @@ window.WATCHES = [
     "name": "Yacht-Master II",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Yellow gold",
     "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "Yellow gold",
     "dial": "Blue",
     "correct": false
    },
@@ -3138,6 +3127,17 @@ window.WATCHES = [
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Deepsea",
+    "nickname": null,
+    "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
     "dial": "Blue",
     "correct": false
    },
@@ -3173,39 +3173,6 @@ window.WATCHES = [
     "name": "Deepsea Challenge",
     "nickname": null,
     "caseType": "Oyster, 50 mm",
-    "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Deepsea Challenge",
-    "nickname": null,
-    "caseType": "Oyster, 50 mm",
-    "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Domed, set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Deepsea Challenge",
-    "nickname": null,
-    "caseType": "Oyster, 50 mm",
-    "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Deepsea Challenge",
-    "nickname": null,
-    "caseType": "Oyster, 50 mm",
     "caseMaterial": "RLX titanium",
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
@@ -3218,10 +3185,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 50 mm",
     "caseMaterial": "RLX titanium",
-    "bezel": "Domed, set with diamonds",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "RLX titanium",
-    "dial": "Green",
+    "dial": "Intense black",
     "correct": false
    },
    {
@@ -3232,7 +3199,40 @@ window.WATCHES = [
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "RLX titanium",
-    "dial": "Green",
+    "dial": "Slate ombré",
+    "correct": false
+   },
+   {
+    "name": "Deepsea Challenge",
+    "nickname": null,
+    "caseType": "Oyster, 50 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Deepsea Challenge",
+    "nickname": null,
+    "caseType": "Oyster, 50 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate ombré",
+    "correct": false
+   },
+   {
+    "name": "Deepsea Challenge",
+    "nickname": null,
+    "caseType": "Oyster, 50 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate ombré",
     "correct": false
    }
   ]
@@ -3255,23 +3255,56 @@ window.WATCHES = [
    {
     "name": "Explorer",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Smooth",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pink",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
     "name": "Explorer",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
     "correct": false
    },
    {
@@ -3284,39 +3317,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Black",
     "correct": true
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
-    "correct": false
    }
   ]
  },
@@ -3347,6 +3347,50 @@ window.WATCHES = [
     "correct": false
    },
    {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
     "name": "Explorer",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
@@ -3356,50 +3400,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Black",
     "correct": true
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Smooth",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Ice blue",
-    "correct": false
    }
   ]
  },
@@ -3426,13 +3426,13 @@ window.WATCHES = [
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Royal blue",
+    "dial": "Turquoise blue",
     "correct": false
    },
    {
-    "name": "Yacht-Master",
+    "name": "Explorer",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Smooth",
     "strapType": "Oyster",
@@ -3443,12 +3443,12 @@ window.WATCHES = [
    {
     "name": "Explorer",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -3463,25 +3463,25 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Yacht-Master",
+    "name": "Explorer",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Royal blue",
+    "dial": "Turquoise blue",
     "correct": false
    },
    {
-    "name": "Yacht-Master",
+    "name": "Explorer",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Smooth",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Black",
+    "dial": "Turquoise blue",
     "correct": false
    }
   ]
@@ -3503,46 +3503,13 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Explorer II",
-    "nickname": "James Cameron",
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Fixed, 24-hour graduated",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Explorer II",
     "nickname": "Polar",
-    "caseType": "Oyster, 42 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Fixed, 24-hour graduated",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Explorer II",
-    "nickname": "James Cameron",
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Fixed, 24-hour graduated",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Explorer II",
-    "nickname": "Polar",
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Fixed, 24-hour graduated",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "White",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -3558,13 +3525,46 @@ window.WATCHES = [
    },
    {
     "name": "Explorer II",
-    "nickname": "James Cameron",
+    "nickname": "Smurf",
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and platinum",
+    "caseMaterial": "Oystersteel",
     "bezel": "Fixed, 24-hour graduated",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Green",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Polar",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
     "correct": false
    }
   ]
@@ -3586,11 +3586,11 @@ window.WATCHES = [
   "answers": [
    {
     "name": "GMT-Master II",
-    "nickname": "Batman",
+    "nickname": "Pepsi",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
-    "strapType": "Oyster",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Meteorite",
     "correct": false
@@ -3600,7 +3600,18 @@ window.WATCHES = [
     "nickname": "Batman",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Black",
@@ -3608,33 +3619,11 @@ window.WATCHES = [
    },
    {
     "name": "GMT-Master II",
-    "nickname": "Sprite",
+    "nickname": "Pepsi",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Meteorite",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": "Sprite",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Meteorite",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": "Sprite",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
-    "strapType": "Oyster",
+    "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Black",
     "correct": false
@@ -3649,6 +3638,17 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Black",
     "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Meteorite",
+    "correct": false
    }
   ]
  },
@@ -3669,13 +3669,13 @@ window.WATCHES = [
   "answers": [
    {
     "name": "GMT-Master II",
-    "nickname": "Pepsi",
+    "nickname": "Bruce Wayne",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
     "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
-    "dial": "Black",
+    "dial": "Tiger iron",
     "correct": false
    },
    {
@@ -3683,43 +3683,10 @@ window.WATCHES = [
     "nickname": "Bruce Wayne",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": "Pepsi",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
     "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": "Pepsi",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": "Bruce Wayne",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
+    "dial": "Tiger iron",
     "correct": false
    },
    {
@@ -3732,6 +3699,39 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Black",
     "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Tiger iron",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
    }
   ]
  },
@@ -3752,6 +3752,17 @@ window.WATCHES = [
   "answers": [
    {
     "name": "GMT-Master II",
+    "nickname": "Bruce Wayne",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
     "nickname": "Root Beer",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and Everose gold",
@@ -3763,32 +3774,10 @@ window.WATCHES = [
    },
    {
     "name": "GMT-Master II",
-    "nickname": "Sprite",
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "White gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
     "nickname": "Root Beer",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
-    "strapType": "Jubilee",
-    "strapMaterial": "White gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": "Sprite",
-    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Black",
@@ -3796,12 +3785,12 @@ window.WATCHES = [
    },
    {
     "name": "GMT-Master II",
-    "nickname": "Sprite",
+    "nickname": "Bruce Wayne",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "White gold",
+    "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
     "strapType": "Jubilee",
-    "strapMaterial": "White gold",
+    "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Black",
     "correct": false
    },
@@ -3815,6 +3804,17 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Black",
     "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Bruce Wayne",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Black",
+    "correct": false
    }
   ]
  },
@@ -3841,17 +3841,6 @@ window.WATCHES = [
     "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
-    "dial": "Meteorite",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
     "dial": "Black",
     "correct": false
    },
@@ -3860,8 +3849,19 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
     "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
     "dial": "Meteorite",
     "correct": false
@@ -3882,10 +3882,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
-    "dial": "Meteorite",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -3893,10 +3893,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
     "strapType": "Jubilee",
     "strapMaterial": "Yellow gold",
-    "dial": "Black",
+    "dial": "Meteorite",
     "correct": false
    }
   ]
@@ -3918,24 +3918,24 @@ window.WATCHES = [
   "answers": [
    {
     "name": "GMT-Master II",
-    "nickname": "Bruce Wayne",
+    "nickname": "Root Beer",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
+    "caseMaterial": "White gold",
     "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Black",
+    "strapMaterial": "White gold",
+    "dial": "Meteorite",
     "correct": false
    },
    {
     "name": "GMT-Master II",
-    "nickname": "Pepsi",
+    "nickname": "Root Beer",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Black",
+    "strapMaterial": "White gold",
+    "dial": "Green",
     "correct": false
    },
    {
@@ -3946,18 +3946,18 @@ window.WATCHES = [
     "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "White gold",
-    "dial": "Black",
+    "dial": "Green",
     "correct": false
    },
    {
     "name": "GMT-Master II",
-    "nickname": "Bruce Wayne",
+    "nickname": "Pepsi",
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Meteorite",
+    "strapMaterial": "White gold",
+    "dial": "Green",
     "correct": false
    },
    {
@@ -3973,10 +3973,10 @@ window.WATCHES = [
    },
    {
     "name": "GMT-Master II",
-    "nickname": "Bruce Wayne",
+    "nickname": "Root Beer",
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "White gold",
-    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "White gold",
     "dial": "Meteorite",
@@ -4000,24 +4000,13 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Lady+Datejust-M279135RBR+0001/p/17302733",
   "answers": [
    {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Set with diamonds",
-    "strapType": "President",
-    "strapMaterial": "Oystersteel",
-    "dial": "Chocolate set with diamonds",
-    "correct": false
-   },
-   {
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
     "strapType": "President",
-    "strapMaterial": "Everose gold",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Chocolate set with diamonds",
     "correct": false
    },
@@ -4025,32 +4014,32 @@ window.WATCHES = [
     "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Set with diamonds",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Chocolate set with diamonds",
     "correct": false
    },
    {
     "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Jubilee",
+    "bezel": "Fluted",
+    "strapType": "President",
     "strapMaterial": "Everose gold",
-    "dial": "Chocolate set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Set with diamonds",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
     "dial": "Chocolate set with diamonds",
     "correct": false
    },
@@ -4064,6 +4053,17 @@ window.WATCHES = [
     "strapMaterial": "Everose gold",
     "dial": "Chocolate set with diamonds",
     "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Everose gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
    }
   ]
  },
@@ -4083,13 +4083,13 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Lady+Datejust-M279139RBR+0008/p/17305407",
   "answers": [
    {
-    "name": "Lady-Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
-    "strapMaterial": "White gold",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    },
@@ -4108,9 +4108,20 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Rosé-colour set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
     "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "Jubilee",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
     "strapMaterial": "White gold",
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
@@ -4121,31 +4132,20 @@ window.WATCHES = [
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "White gold and diamonds",
     "bezel": "Set with diamonds",
-    "strapType": "Jubilee",
+    "strapType": "President",
     "strapMaterial": "White gold",
-    "dial": "Mother-of-pearl set with diamonds",
+    "dial": "Rosé-colour set with diamonds",
     "correct": false
    },
    {
-    "name": "Oyster Perpetual",
+    "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "White gold and diamonds",
+    "caseMaterial": "Oystersteel",
     "bezel": "Set with diamonds",
     "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Mother-of-pearl set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "President",
-    "strapMaterial": "White gold",
-    "dial": "Mother-of-pearl set with diamonds",
+    "strapMaterial": "Oystersteel",
+    "dial": "Rosé-colour set with diamonds",
     "correct": false
    }
   ]
@@ -4169,67 +4169,67 @@ window.WATCHES = [
     "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "White gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "White gold",
+    "dial": "Pink",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "White gold",
+    "dial": "Pink",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Pink",
     "correct": true
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "White gold",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Jubilee",
-    "strapMaterial": "White gold",
-    "dial": "Pink",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "White gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Jubilee",
-    "strapMaterial": "White gold",
-    "dial": "Pink",
-    "correct": false
    }
   ]
  },
@@ -4249,6 +4249,28 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Lady+Datejust-M279171+0028/p/17305211",
   "answers": [
    {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Rosé-colour set with diamonds",
+    "correct": false
+   },
+   {
     "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
@@ -4260,47 +4282,25 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Silver set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Rosé-colour set with diamonds",
     "correct": false
    },
    {
@@ -4332,13 +4332,13 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Lady+Datejust-M279174+0020/p/17303370",
   "answers": [
    {
-    "name": "Lady-Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel, yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
     "dial": "White",
     "correct": false
    },
@@ -4357,32 +4357,32 @@ window.WATCHES = [
     "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel, yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "caseMaterial": "Everose gold and diamonds",
     "bezel": "Fluted",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
+    "strapMaterial": "Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
     "dial": "White",
     "correct": false
    },
@@ -4392,9 +4392,9 @@ window.WATCHES = [
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
-    "strapType": "Oyster",
+    "strapType": "Jubilee",
     "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
+    "dial": "White",
     "correct": false
    }
   ]
@@ -4418,22 +4418,22 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "caseMaterial": "Everose gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Silver set with diamonds",
+    "strapMaterial": "Everose gold",
+    "dial": "White",
     "correct": false
    },
    {
     "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "Everose gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
+    "strapMaterial": "Everose gold",
+    "dial": "Silver set with diamonds",
     "correct": false
    },
    {
@@ -4451,33 +4451,33 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Set with diamonds",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Rosé-colour set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel, yellow gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "Jubilee",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Rosé-colour set with diamonds",
+    "dial": "Silver set with diamonds",
     "correct": false
    },
    {
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver set with diamonds",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "White",
     "correct": false
    }
   ]
@@ -4498,14 +4498,14 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Land+Dweller-M127234+0001/p/17305800",
   "answers": [
    {
-    "name": "Land-Dweller",
+    "name": "Day-Date",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold and diamonds",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Intense white",
+    "strapMaterial": "Oystersteel",
+    "dial": "Ice blue set with diamonds",
     "correct": false
    },
    {
@@ -4513,32 +4513,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Oystersteel",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
+    "dial": "Intense white",
     "correct": false
    },
    {
@@ -4555,9 +4533,31 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Intense white",
@@ -4583,50 +4583,6 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Fluted",
@@ -4639,10 +4595,54 @@ window.WATCHES = [
     "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
     "dial": "Intense white",
     "correct": false
    }
@@ -4664,10 +4664,32 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Land+Dweller-36-M127236+0001/p/17305802",
   "answers": [
    {
-    "name": "Land-Dweller",
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum and diamonds",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
@@ -4677,18 +4699,7 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Platinum",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
@@ -4710,23 +4721,12 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum and diamonds",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
     "dial": "Intense white set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue",
     "correct": false
    }
   ]
@@ -4758,7 +4758,29 @@ window.WATCHES = [
     "correct": true
    },
    {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense white set with diamonds",
+    "correct": false
+   },
+   {
     "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense white set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Everose gold and diamonds",
@@ -4772,44 +4794,22 @@ window.WATCHES = [
     "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold and diamonds",
+    "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
+    "strapMaterial": "Oystersteel",
     "dial": "Intense white set with diamonds",
     "correct": false
    },
    {
-    "name": "Land-Dweller",
+    "name": "Day-Date",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold and diamonds",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense white set with diamonds",
     "correct": false
    }
   ]
@@ -4832,31 +4832,20 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
     "dial": "Ice blue set with diamonds",
     "correct": false
    },
    {
-    "name": "Day-Date",
+    "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Day-Date",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum and diamonds",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
     "dial": "Ice blue set with diamonds",
@@ -4866,11 +4855,22 @@ window.WATCHES = [
     "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum",
     "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
-    "dial": "Intense white",
+    "dial": "Ice blue set with diamonds",
     "correct": false
    },
    {
@@ -4885,14 +4885,14 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Day-Date",
+    "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Platinum",
     "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
-    "dial": "Intense white",
+    "dial": "Ice blue set with diamonds",
     "correct": false
    }
   ]
@@ -4913,11 +4913,11 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Land+Dweller-M127334+0001/p/17305805",
   "answers": [
    {
-    "name": "Day-Date",
+    "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Oystersteel",
     "dial": "Intense white",
@@ -4926,23 +4926,34 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Fluted",
+    "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
+    "dial": "Intense white",
     "correct": false
    },
    {
-    "name": "Day-Date",
+    "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Everose gold and diamonds",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
+    "dial": "Intense white",
     "correct": false
    },
    {
@@ -4955,17 +4966,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Intense white",
     "correct": true
-   },
-   {
-    "name": "Day-Date",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Ice blue",
-    "correct": false
    },
    {
     "name": "Land-Dweller",
@@ -4996,51 +4996,18 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Land+Dweller-M127335+0001/p/17305806",
   "answers": [
    {
-    "name": "Explorer",
+    "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Everose gold",
-    "dial": "Intense white",
+    "dial": "Ice blue set with diamonds",
     "correct": false
    },
    {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
+    "name": "GMT-Master II",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
@@ -5060,6 +5027,39 @@ window.WATCHES = [
     "strapMaterial": "Everose gold",
     "dial": "Intense white",
     "correct": true
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
    }
   ]
  },
@@ -5081,23 +5081,23 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Platinum",
     "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
-    "dial": "Ice blue",
+    "dial": "Intense white",
     "correct": false
    },
    {
-    "name": "GMT-Master II",
+    "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Set with diamonds",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
+    "strapMaterial": "Platinum",
+    "dial": "Intense white",
     "correct": false
    },
    {
@@ -5112,7 +5112,18 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "GMT-Master II",
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum",
@@ -5126,22 +5137,11 @@ window.WATCHES = [
     "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
-    "correct": false
-   },
-   {
-    "name": "GMT-Master II",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Ice blue",
+    "strapMaterial": "Platinum",
+    "dial": "Intense white",
     "correct": false
    }
   ]
@@ -5175,34 +5175,45 @@ window.WATCHES = [
    {
     "name": "Land-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold and diamonds",
-    "bezel": "Set with diamonds",
+    "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Everose gold",
     "dial": "Intense white set with diamonds",
     "correct": false
    },
    {
-    "name": "Land-Dweller",
+    "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Platinum",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
     "dial": "Intense white set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue set with diamonds",
     "correct": false
    },
    {
@@ -5215,17 +5226,6 @@ window.WATCHES = [
     "strapMaterial": "Everose gold",
     "dial": "Intense white set with diamonds",
     "correct": true
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue set with diamonds",
-    "correct": false
    }
   ]
  },
@@ -5245,13 +5245,13 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Land+Dweller-40-M127386TBR+0001/p/17305809",
   "answers": [
    {
-    "name": "Explorer",
+    "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
+    "caseMaterial": "Everose gold and diamonds",
     "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
+    "strapMaterial": "Everose gold",
     "dial": "Ice blue set with diamonds",
     "correct": false
    },
@@ -5259,8 +5259,30 @@ window.WATCHES = [
     "name": "Land-Dweller",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum and diamonds",
+    "caseMaterial": "Everose gold and diamonds",
     "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Flat Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum and diamonds",
+    "bezel": "Set with diamonds",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
     "dial": "Ice blue set with diamonds",
@@ -5278,32 +5300,10 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Explorer",
+    "name": "Day-Date",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Platinum and diamonds",
-    "bezel": "Fluted",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Land-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
-    "bezel": "Set with diamonds",
-    "strapType": "Flat Jubilee",
-    "strapMaterial": "Platinum",
-    "dial": "Ice blue set with diamonds",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Platinum",
     "bezel": "Fluted",
     "strapType": "Flat Jubilee",
     "strapMaterial": "Platinum",
@@ -5330,6 +5330,61 @@ window.WATCHES = [
    {
     "name": "Oyster Perpetual",
     "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
@@ -5337,61 +5392,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Silver",
     "correct": true
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Turquoise blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Turquoise blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Turquoise blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
-    "correct": false
    }
   ]
  },
@@ -5411,13 +5411,13 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Oyster-Perpetual-28-M276200+0009/p/17305830",
   "answers": [
    {
-    "name": "Lady-Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Candy pink",
     "correct": false
    },
@@ -5433,18 +5433,18 @@ window.WATCHES = [
     "correct": false
    },
    {
-    "name": "Lady-Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Candy pink",
     "correct": false
    },
    {
-    "name": "Oyster Perpetual",
+    "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel",
@@ -5466,13 +5466,13 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Oyster Perpetual",
+    "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseMaterial": "Everose gold",
     "bezel": "Set with diamonds",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Candy pink",
     "correct": false
    }
@@ -5505,17 +5505,6 @@ window.WATCHES = [
     "correct": false
    },
    {
-    "name": "Lady-Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Mother-of-pearl set with diamonds",
-    "correct": false
-   },
-   {
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
@@ -5527,13 +5516,24 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Lady-Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
+    "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
     "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    },
@@ -5549,7 +5549,7 @@ window.WATCHES = [
     "correct": false
    },
    {
-    "name": "Oyster Perpetual",
+    "name": "Lady-Datejust",
     "nickname": null,
     "caseType": "Oyster, 28 mm",
     "caseMaterial": "Yellow gold and diamonds",
@@ -5578,19 +5578,41 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Oyster Perpetual",
-    "nickname": "Tiffany",
+    "nickname": "Celebration",
     "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
+    "strapMaterial": "Everose gold",
+    "dial": "Turquoise blue",
     "correct": false
    },
    {
     "name": "Oyster Perpetual",
-    "nickname": "Wimbledon",
-    "caseType": "Oyster, 28 mm",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Turquoise blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Tiffany",
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Turquoise blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
@@ -5611,35 +5633,13 @@ window.WATCHES = [
    },
    {
     "name": "Oyster Perpetual",
-    "nickname": "Wimbledon",
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
     "nickname": "Tiffany",
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Turquoise blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": "Wimbledon",
     "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Everose gold",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Silver",
+    "strapMaterial": "Everose gold",
+    "dial": "Turquoise blue",
     "correct": false
    }
   ]
@@ -5671,13 +5671,24 @@ window.WATCHES = [
     "correct": true
    },
    {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseMaterial": "Everose gold",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Pistachio",
     "correct": false
    },
@@ -5685,15 +5696,15 @@ window.WATCHES = [
     "name": "Datejust",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseMaterial": "Everose gold",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Pistachio",
     "correct": false
    },
    {
-    "name": "Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
@@ -5705,17 +5716,6 @@ window.WATCHES = [
    },
    {
     "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Pistachio",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
@@ -5747,6 +5747,39 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Beige",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
@@ -5754,47 +5787,14 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Datejust",
+    "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
+    "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Beige",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Beige",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Beige",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 31 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Beige",
+    "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    },
    {
@@ -5802,7 +5802,7 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Beige",
@@ -5829,11 +5829,11 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 34 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseMaterial": "Oystersteel",
     "bezel": "Set with diamonds",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Lavender",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pistachio",
     "correct": false
    },
    {
@@ -5850,34 +5850,23 @@ window.WATCHES = [
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 34 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 34 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 34 mm",
+    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Green",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pistachio",
     "correct": false
    },
    {
@@ -5890,6 +5879,17 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Lavender",
     "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Lavender",
+    "correct": false
    }
   ]
  },
@@ -5911,6 +5911,50 @@ window.WATCHES = [
    {
     "name": "Oyster Perpetual",
     "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Medium blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Medium blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
     "caseType": "Oyster, 34 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
@@ -5923,55 +5967,11 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 34 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Medium blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Yellow gold",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pistachio",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Medium blue",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 34 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pistachio",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 28 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Pistachio",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
     "correct": false
    }
   ]
@@ -5995,54 +5995,21 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Explorer",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
+    "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Silver",
+    "dial": "Slate",
     "correct": false
    },
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "Yellow gold",
     "dial": "Silver",
     "correct": false
    },
@@ -6056,6 +6023,39 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Silver",
     "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
    }
   ]
  },
@@ -6075,46 +6075,46 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Oyster-Perpetual-36-M126000+0005/p/17304443",
   "answers": [
    {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseMaterial": "Yellow gold",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
-    "dial": "Lavender",
+    "dial": "Green",
     "correct": false
    },
    {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Lavender",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
+    "name": "Day-Date",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Green",
     "correct": false
    },
    {
-    "name": "Datejust",
+    "name": "Day-Date",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Oystersteel",
     "dial": "Green",
     "correct": false
    },
@@ -6133,11 +6133,11 @@ window.WATCHES = [
     "name": "Oyster Perpetual",
     "nickname": null,
     "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Lavender",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
     "correct": false
    }
   ]
@@ -6160,34 +6160,12 @@ window.WATCHES = [
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 31 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Silver",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Domed",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Turquoise blue",
+    "dial": "Lavender",
     "correct": false
    },
    {
@@ -6204,23 +6182,45 @@ window.WATCHES = [
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
+    "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
+    "bezel": "Set with diamonds",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Turquoise blue",
+    "dial": "Silver",
     "correct": false
    },
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Turquoise blue",
+    "strapMaterial": "Oystersteel",
+    "dial": "Lavender",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Lavender",
     "correct": false
    }
   ]
@@ -6248,61 +6248,61 @@ window.WATCHES = [
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
     "dial": "Green",
     "correct": true
    },
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold and diamonds",
-    "bezel": "Set with diamonds",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Green",
-    "correct": false
-   },
-   {
-    "name": "Oyster Perpetual",
-    "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Yellow gold and diamonds",
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold",
     "bezel": "Domed",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
-    "dial": "Green",
+    "dial": "Mother-of-pearl set with diamonds",
     "correct": false
    },
    {
     "name": "Oyster Perpetual",
     "nickname": null,
-    "caseType": "Oyster, 36 mm",
-    "caseMaterial": "Oystersteel",
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold",
     "bezel": "Domed",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "Yellow gold",
     "dial": "Green",
     "correct": false
    }
@@ -6325,10 +6325,21 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Sea-Dweller",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 43 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
     "nickname": "Red Sea-Dweller",
     "caseType": "Oyster, 43 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Intense black",
@@ -6336,10 +6347,32 @@ window.WATCHES = [
    },
    {
     "name": "Sea-Dweller",
-    "nickname": "Polar",
+    "nickname": "Celebration",
     "caseType": "Oyster, 43 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 43 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": "Red Sea-Dweller",
+    "caseType": "Oyster, 43 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Intense black",
@@ -6355,39 +6388,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "Intense black",
     "correct": true
-   },
-   {
-    "name": "Sea-Dweller",
-    "nickname": "Polar",
-    "caseType": "Oyster, 43 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Sea-Dweller",
-    "nickname": "Polar",
-    "caseType": "Oyster, 43 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Sea-Dweller",
-    "nickname": "Red Sea-Dweller",
-    "caseType": "Oyster, 43 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Intense black",
-    "correct": false
    }
   ]
  },
@@ -6409,12 +6409,23 @@ window.WATCHES = [
    {
     "name": "Sea-Dweller",
     "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
     "caseType": "Oyster, 43 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Domed",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Chocolate",
+    "dial": "Intense black",
     "correct": false
    },
    {
@@ -6422,27 +6433,16 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 43 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Domed",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Chocolate",
+    "dial": "Intense black",
     "correct": false
    },
    {
     "name": "Sea-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 43 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Sea-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 43 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
@@ -6464,9 +6464,9 @@ window.WATCHES = [
    {
     "name": "Sea-Dweller",
     "nickname": null,
-    "caseType": "Oyster, 43 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Domed",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Intense black",
@@ -6493,22 +6493,44 @@ window.WATCHES = [
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Bright black",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Mint green",
     "correct": false
    },
    {
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "White gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Bright black",
+    "dial": "Intense white",
     "correct": false
    },
    {
@@ -6523,36 +6545,14 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Sky-Dweller",
+    "name": "Yacht-Master",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
+    "caseMaterial": "White gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Sky-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Sky-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Bright black",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Mint green",
     "correct": false
    }
   ]
@@ -6573,39 +6573,6 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Sky+Dweller-M336239+0002/p/17305540",
   "answers": [
    {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Sky-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
@@ -6622,8 +6589,19 @@ window.WATCHES = [
     "caseType": "Oyster, 42 mm",
     "caseMaterial": "White gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
+    "strapType": "Jubilee",
     "strapMaterial": "White gold",
+    "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Bright black",
     "correct": false
    },
@@ -6631,11 +6609,33 @@ window.WATCHES = [
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "White gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Bright black",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "White gold",
+    "dial": "Champagne-colour",
     "correct": false
    }
   ]
@@ -6659,33 +6659,55 @@ window.WATCHES = [
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Slate",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
     "correct": false
    },
    {
-    "name": "Sky-Dweller",
+    "name": "Explorer II",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Slate",
+    "dial": "Black",
     "correct": false
    },
    {
-    "name": "Yacht-Master",
+    "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Slate",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -6698,28 +6720,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Intense white",
     "correct": true
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense white",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Intense white",
-    "correct": false
    }
   ]
  },
@@ -6742,10 +6742,10 @@ window.WATCHES = [
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
+    "strapMaterial": "Everose gold",
     "dial": "Mint green",
     "correct": false
    },
@@ -6753,22 +6753,22 @@ window.WATCHES = [
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "Oystersteel and white gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Bright black",
+    "dial": "Slate",
     "correct": false
    },
    {
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Mint green",
+    "dial": "Slate",
     "correct": false
    },
    {
@@ -6790,18 +6790,18 @@ window.WATCHES = [
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Bright black",
+    "dial": "Slate",
     "correct": false
    },
    {
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Bright black",
+    "dial": "Mint green",
     "correct": false
    }
   ]
@@ -6822,51 +6822,7 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Sky+Dweller-M336935+0004/p/17305559",
   "answers": [
    {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Slate",
-    "correct": false
-   },
-   {
-    "name": "Sky-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Bright black",
-    "correct": false
-   },
-   {
-    "name": "Sky-Dweller",
+    "name": "Explorer II",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
     "caseMaterial": "Everose gold",
@@ -6886,6 +6842,50 @@ window.WATCHES = [
     "strapMaterial": "Everose gold",
     "dial": "Slate",
     "correct": true
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
+    "correct": false
    }
   ]
  },
@@ -6910,52 +6910,19 @@ window.WATCHES = [
     "caseType": "Oyster, 42 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Blue-green",
-    "correct": false
-   },
-   {
-    "name": "Sky-Dweller",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
     "strapType": "Jubilee",
     "strapMaterial": "Everose gold",
     "dial": "Blue-green",
     "correct": true
    },
    {
-    "name": "Yacht-Master",
+    "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "White gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Jubilee",
-    "strapMaterial": "Oystersteel",
-    "dial": "Blue-green",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Jubilee",
-    "strapMaterial": "Everose gold",
-    "dial": "Blue-green",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
-    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
     "dial": "Blue-green",
     "correct": false
    },
@@ -6963,11 +6930,44 @@ window.WATCHES = [
     "name": "Sky-Dweller",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and white gold",
+    "caseMaterial": "White gold",
     "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "strapType": "Jubilee",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
     "dial": "Blue-green",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
     "correct": false
    }
   ]
@@ -6988,17 +6988,6 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Submariner-M124060+0001/p/17304427",
   "answers": [
    {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
     "name": "Submariner",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
@@ -7010,14 +6999,47 @@ window.WATCHES = [
     "correct": true
    },
    {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
     "name": "Submariner",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Royal blue",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
     "correct": false
    },
    {
@@ -7028,29 +7050,7 @@ window.WATCHES = [
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
+    "dial": "White",
     "correct": false
    }
   ]
@@ -7074,22 +7074,33 @@ window.WATCHES = [
     "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Black",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
     "correct": false
    },
    {
     "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
+    "strapMaterial": "Oystersteel",
     "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -7108,7 +7119,7 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Black",
@@ -7118,21 +7129,10 @@ window.WATCHES = [
     "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
+    "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Royal blue",
     "correct": false
    }
@@ -7155,21 +7155,21 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Submariner Date",
-    "nickname": "Bluesy",
+    "nickname": "Hulk",
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
+    "dial": "Black",
     "correct": false
    },
    {
     "name": "Submariner Date",
-    "nickname": "Starbucks",
+    "nickname": "Hulk",
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Black",
@@ -7179,11 +7179,11 @@ window.WATCHES = [
     "name": "Submariner Date",
     "nickname": "Starbucks",
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "White gold",
     "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
+    "strapMaterial": "White gold",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -7199,23 +7199,23 @@ window.WATCHES = [
    },
    {
     "name": "Submariner Date",
-    "nickname": "Bluesy",
+    "nickname": "Starbucks",
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
+    "strapMaterial": "White gold",
+    "dial": "Black",
     "correct": false
    },
    {
     "name": "Submariner Date",
-    "nickname": "Bluesy",
+    "nickname": "Hulk",
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
+    "strapMaterial": "White gold",
     "dial": "Black",
     "correct": false
    }
@@ -7238,57 +7238,24 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Submariner Date",
-    "nickname": "Bluesy",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": "Hulk",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": "Hulk",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": "Bluesy",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
     "nickname": "Hulk",
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Black",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Royal blue",
     "correct": false
    },
    {
@@ -7301,6 +7268,39 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Royal blue",
     "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Hulk",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Hulk",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Royal blue",
+    "correct": false
    }
   ]
  },
@@ -7323,22 +7323,44 @@ window.WATCHES = [
     "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Royal blue",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
     "correct": false
    },
    {
-    "name": "Datejust",
+    "name": "Submariner Date",
     "nickname": null,
-    "caseType": "Oyster, 41 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Royal blue",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -7360,29 +7382,7 @@ window.WATCHES = [
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Oystersteel and yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and yellow gold",
-    "dial": "Black",
+    "dial": "Green",
     "correct": false
    }
   ]
@@ -7407,6 +7407,17 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
@@ -7414,14 +7425,14 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Datejust",
+    "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Black",
+    "strapMaterial": "Oystersteel",
+    "dial": "Royal blue",
     "correct": false
    },
    {
@@ -7429,18 +7440,7 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Datejust",
-    "nickname": null,
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
     "dial": "Royal blue",
@@ -7450,22 +7450,22 @@ window.WATCHES = [
     "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Black",
+    "strapMaterial": "Oystersteel",
+    "dial": "Royal blue",
     "correct": false
    },
    {
-    "name": "Datejust",
+    "name": "Submariner Date",
     "nickname": null,
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "Yellow gold",
+    "caseMaterial": "Oystersteel",
     "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Royal blue",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
     "correct": false
    }
   ]
@@ -7487,13 +7487,46 @@ window.WATCHES = [
   "answers": [
    {
     "name": "Submariner Date",
-    "nickname": "Bluesy",
+    "nickname": "Kermit",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Cookie Monster",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Kermit",
     "caseType": "Oyster, 41 mm",
     "caseMaterial": "White gold",
     "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "White gold",
     "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Cookie Monster",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -7509,46 +7542,13 @@ window.WATCHES = [
    },
    {
     "name": "Submariner Date",
-    "nickname": "Cookie Monster",
+    "nickname": "Kermit",
     "caseType": "Oyster, 41 mm",
-    "caseMaterial": "White gold",
+    "caseMaterial": "Oystersteel and yellow gold",
     "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "White gold",
+    "strapMaterial": "Oystersteel and yellow gold",
     "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": "Bluesy",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "White gold",
-    "dial": "Black",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": "Bluesy",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "White gold",
-    "dial": "Royal blue",
-    "correct": false
-   },
-   {
-    "name": "Submariner Date",
-    "nickname": "Cookie Monster",
-    "caseType": "Oyster, 41 mm",
-    "caseMaterial": "White gold",
-    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "White gold",
-    "dial": "Black",
     "correct": false
    }
   ]
@@ -7571,45 +7571,23 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "RLX titanium",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Slate",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "RLX titanium",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "RLX titanium",
     "dial": "Chocolate",
     "correct": false
    },
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "RLX titanium",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oyster",
-    "strapMaterial": "RLX titanium",
-    "dial": "Slate",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Slate",
+    "strapMaterial": "White gold",
+    "dial": "Chocolate",
     "correct": false
    },
    {
@@ -7627,10 +7605,32 @@ window.WATCHES = [
     "name": "Yacht-Master",
     "nickname": null,
     "caseType": "Oyster, 37 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
     "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Chocolate",
     "correct": false
    }
@@ -7654,34 +7654,34 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
+    "dial": "Intense black",
     "correct": false
    },
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Chocolate",
+    "strapMaterial": "White gold",
+    "dial": "Intense black",
     "correct": false
    },
    {
     "name": "Yacht-Master",
     "nickname": null,
     "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Chocolate",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Intense black",
     "correct": false
    },
    {
@@ -7700,7 +7700,7 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 37 mm",
     "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oysterflex",
     "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Intense black",
@@ -7709,11 +7709,11 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 37 mm",
+    "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
     "dial": "Intense black",
     "correct": false
    }
@@ -7748,31 +7748,9 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Slate",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Slate",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
+    "caseType": "Oyster, 42 mm",
     "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Slate",
@@ -7781,12 +7759,23 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Oystersteel and platinum",
     "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
     "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Slate",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and platinum",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -7794,7 +7783,18 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 37 mm",
     "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and platinum",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "Slate",
@@ -7820,6 +7820,39 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
@@ -7834,8 +7867,8 @@ window.WATCHES = [
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Everose gold",
     "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
     "dial": "Chocolate",
     "correct": false
    },
@@ -7849,39 +7882,6 @@ window.WATCHES = [
     "strapMaterial": "High-performance elastomer over flexible metal blades",
     "dial": "Diamond-paved",
     "correct": true
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Diamond-paved",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Chocolate",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Everose gold",
-    "dial": "Chocolate",
-    "correct": false
    }
   ]
  },
@@ -7903,50 +7903,6 @@ window.WATCHES = [
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "RLX titanium",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "RLX titanium",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "RLX titanium",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and Everose gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
@@ -7956,14 +7912,58 @@ window.WATCHES = [
     "correct": true
    },
    {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 42 mm",
-    "caseMaterial": "RLX titanium",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
     "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oysterflex",
-    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
     "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Chocolate",
     "correct": false
    }
   ]
@@ -7987,11 +7987,11 @@ window.WATCHES = [
     "name": "Yacht-Master",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
+    "strapMaterial": "White gold",
+    "dial": "Black",
     "correct": false
    },
    {
@@ -7999,10 +7999,10 @@ window.WATCHES = [
     "nickname": null,
     "caseType": "Oyster, 40 mm",
     "caseMaterial": "Oystersteel and platinum",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
+    "dial": "Slate",
     "correct": false
    },
    {
@@ -8020,21 +8020,10 @@ window.WATCHES = [
     "name": "Yacht-Master",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Slate",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
+    "caseMaterial": "White gold",
     "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
+    "strapMaterial": "White gold",
     "dial": "Slate",
     "correct": false
    },
@@ -8042,11 +8031,22 @@ window.WATCHES = [
     "name": "Yacht-Master",
     "nickname": null,
     "caseType": "Oyster, 40 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "caseMaterial": "Oystersteel and platinum",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Intense black",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
     "correct": false
    }
   ]
@@ -8067,31 +8067,9 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Yacht+Master-42-M226627+0001/p/17305563",
   "answers": [
    {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "RLX titanium",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "RLX titanium",
-    "dial": "Diamond-paved",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
+    "name": "Explorer II",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master",
-    "nickname": null,
-    "caseType": "Oyster, 37 mm",
     "caseMaterial": "RLX titanium",
     "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
@@ -8111,25 +8089,47 @@ window.WATCHES = [
     "correct": true
    },
    {
-    "name": "Yacht-Master",
+    "name": "Explorer II",
     "nickname": null,
     "caseType": "Oyster, 42 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
+    "caseMaterial": "RLX titanium",
     "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
+    "strapMaterial": "RLX titanium",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
     "dial": "Diamond-paved",
     "correct": false
    },
    {
     "name": "Yacht-Master",
     "nickname": null,
-    "caseType": "Oyster, 37 mm",
-    "caseMaterial": "Oystersteel and Everose gold",
-    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
     "strapType": "Oyster",
-    "strapMaterial": "Oystersteel and Everose gold",
+    "strapMaterial": "RLX titanium",
     "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Intense black",
     "correct": false
    }
   ]
@@ -8150,7 +8150,40 @@ window.WATCHES = [
   "source": "https://www.betteridge.com/Rolex/Yacht+Master-II-M126680+0001/p/17306016",
   "answers": [
    {
+    "name": "Yacht-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
     "name": "Deepsea",
+    "nickname": null,
+    "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Deepsea",
+    "nickname": null,
+    "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master II",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
     "caseMaterial": "Yellow gold",
@@ -8161,25 +8194,14 @@ window.WATCHES = [
     "correct": false
    },
    {
-    "name": "Yacht-Master II",
-    "nickname": null,
-    "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "D-blue",
-    "correct": false
-   },
-   {
-    "name": "Yacht-Master II",
+    "name": "Deepsea",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
     "caseMaterial": "Yellow gold",
     "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Yellow gold",
-    "dial": "D-blue",
+    "dial": "Bright blue",
     "correct": false
    },
    {
@@ -8192,28 +8214,6 @@ window.WATCHES = [
     "strapMaterial": "Oystersteel",
     "dial": "White",
     "correct": true
-   },
-   {
-    "name": "Deepsea",
-    "nickname": null,
-    "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "D-blue",
-    "correct": false
-   },
-   {
-    "name": "Deepsea",
-    "nickname": null,
-    "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "White",
-    "correct": false
    }
   ]
  },
@@ -8236,11 +8236,11 @@ window.WATCHES = [
     "name": "Yacht-Master II",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Yellow gold",
+    "caseMaterial": "Oystersteel",
     "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Intense black",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
     "correct": false
    },
    {
@@ -8258,44 +8258,8344 @@ window.WATCHES = [
     "name": "Deepsea",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Deepsea",
+    "nickname": null,
+    "caseType": "Oyster, 44 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Deepsea",
+    "nickname": null,
+    "caseType": "Oyster, 44 mm",
     "caseMaterial": "Oystersteel",
     "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "White",
-    "correct": false
-   },
-   {
-    "name": "Deepsea",
-    "nickname": null,
-    "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Oystersteel",
-    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Oystersteel",
-    "dial": "Intense black",
-    "correct": false
-   },
-   {
-    "name": "Deepsea",
-    "nickname": null,
-    "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Yellow gold",
-    "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
-    "strapType": "Oyster",
-    "strapMaterial": "Yellow gold",
-    "dial": "Intense black",
     "correct": false
    },
    {
     "name": "Yacht-Master II",
     "nickname": null,
     "caseType": "Oyster, 44 mm",
-    "caseMaterial": "Oystersteel",
+    "caseMaterial": "Yellow gold",
     "bezel": "Bidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch101",
+  "image": "images/watch101.jpg",
+  "reference": "116500LN",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Black Cerachrom, tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-steel-black-dial-mens-watch-116500ln-box-card-83753/",
+  "answers": [
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch102",
+  "image": "images/watch102.jpg",
+  "reference": "116503",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Yellow gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Champagne-colour",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-champagne-dial-steel-yellow-gold-mens-watch-116503-73992/",
+  "answers": [
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": true
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch103",
+  "image": "images/watch103.jpg",
+  "reference": "116505",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Everose gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Everose gold",
+  "dial": "Chocolate with Arabic numerals",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-brown-chocolate-dial-rose-gold-mens-watch-116505-84502/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Chocolate with Arabic numerals",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch104",
+  "image": "images/watch104.jpg",
+  "reference": "116505",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Everose gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Everose gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-cosmograph-rose-gold-black-dial-mens-watch-116505-77883/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Everose gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Ice blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch105",
+  "image": "images/watch105.jpg",
+  "reference": "116508",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Yellow gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Black and champagne-colour",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-cosmograph-yellow-gold-black-dial-mens-watch-116508-box-card-84734/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black and champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black and champagne-colour",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black and champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Ice blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch106",
+  "image": "images/watch106.jpg",
+  "reference": "116509NG",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "White gold",
+  "bezel": "White gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "White gold",
+  "dial": "Meteorite with Roman numerals",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-white-gold-meteorite-dial-chronograph-mens-watch-116509-85314/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Meteorite with Roman numerals",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch107",
+  "image": "images/watch107.jpg",
+  "reference": "116515LN",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Black Cerachrom, tachymetric scale",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-rose-gold-oysterflex-black-dial-mens-watch-116515-box-card-86018/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch108",
+  "image": "images/watch108.jpg",
+  "reference": "116518",
+  "name": "Cosmograph Daytona",
+  "nickname": "Pikachu",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Black Cerachrom, tachymetric scale",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "Champagne-colour and black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-pikachu-yellow-gold-champagne-dial-mens-watch-116518-86076/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Paul Newman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Pikachu",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour and black",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Paul Newman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour and black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Paul Newman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Pikachu",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour and black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": "Pikachu",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch109",
+  "image": "images/watch109.jpg",
+  "reference": "116520",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Steel, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-chronograph-steel-black-dial-mens-watch-116520-84450/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Ice blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch110",
+  "image": "images/watch110.jpg",
+  "reference": "116520",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Steel, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "White",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-steel-white-dial-mens-watch-116520-82726/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
     "strapType": "Oyster",
     "strapMaterial": "Oystersteel",
     "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Chestnut brown Cerachrom, tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bright black and steel",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch111",
+  "image": "images/watch111.jpg",
+  "reference": "116523",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Yellow gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-steel-yellow-gold-black-dial-mens-watch-116523-77696/",
+  "answers": [
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch112",
+  "image": "images/watch112.jpg",
+  "reference": "116523",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Yellow gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Silver and black with Arabic numerals",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-daytona-steel-yellow-gold-panda-dial-mens-watch-116523-box-card-81790/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Platinum",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver and black with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Platinum",
+    "dial": "Silver and black with Arabic numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Platinum",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver and black with Arabic numerals",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch113",
+  "image": "images/watch113.png",
+  "reference": "M126508-0008",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Yellow gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Bright green and golden",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126508-0008",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright green and golden",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Bright green and golden",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Bright green and golden",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright green and golden",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Steel, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Bright green and golden",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright green and golden",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch114",
+  "image": "images/watch114.png",
+  "reference": "M126509-0001",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "White gold",
+  "bezel": "White gold, engraved tachymetric scale",
+  "strapType": "Oyster",
+  "strapMaterial": "White gold",
+  "dial": "Bright black and steel",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126509-0001",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Yellow gold, engraved tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Bright black and steel",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "White gold, engraved tachymetric scale",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bright black and steel",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch115",
+  "image": "images/watch115.png",
+  "reference": "M126515LN-0006",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Black Cerachrom, tachymetric scale",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "Sundust and bright black",
+  "strapMaterialSource": "Oysterflex design",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126515LN-0006",
+  "answers": [
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Sundust and bright black",
+    "correct": true
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Sundust and bright black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Sundust and bright black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Black Cerachrom, tachymetric scale",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Meteorite with Roman numerals",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch116",
+  "image": "images/watch116.png",
+  "reference": "M126589RBR-0001",
+  "name": "Cosmograph Daytona",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "White gold and diamonds",
+  "bezel": "Set with diamonds",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "White and black mother-of-pearl set with diamonds",
+  "strapMaterialSource": "Oysterflex design",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126589RBR-0001",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour and black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "White and black mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour and black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "White and black mother-of-pearl set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Champagne-colour and black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Set with diamonds",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "White and black mother-of-pearl set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch117",
+  "image": "images/watch117.png",
+  "reference": "M278240-0018",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Bright blue",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M278240-0018",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch118",
+  "image": "images/watch118.png",
+  "reference": "M278241-0018",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Oystersteel and Everose gold",
+  "bezel": "Domed",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and Everose gold",
+  "dial": "Slate",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M278241-0018",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Slate",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Slate",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch119",
+  "image": "images/watch119.png",
+  "reference": "M278274-0018",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Mint green",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M278274-0018",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Mint green",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch120",
+  "image": "images/watch120.png",
+  "reference": "M278288RBR-0041",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Yellow gold and diamonds",
+  "bezel": "Set with diamonds",
+  "strapType": "President",
+  "strapMaterial": "Yellow gold",
+  "dial": "Red ombré set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M278288RBR-0041",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Red ombré set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Red ombré set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Red ombré set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch121",
+  "image": "images/watch121.png",
+  "reference": "M278343RBR-0015",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Oystersteel, yellow gold and diamonds",
+  "bezel": "Domed, set with diamonds",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Olive-green set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M278343RBR-0015",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch122",
+  "image": "images/watch122.png",
+  "reference": "M278384RBR-0008",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Oystersteel, white gold and diamonds",
+  "bezel": "Set with diamonds",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "White mother-of-pearl set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M278384RBR-0008",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch123",
+  "image": "images/watch123.jpg",
+  "reference": "116231",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and Everose gold",
+  "bezel": "Fluted",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and Everose gold",
+  "dial": "White",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-36-steel-rose-gold-white-roman-dial-mens-watch-116231-79340/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch124",
+  "image": "images/watch124.jpg",
+  "reference": "116233",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Silver",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-36-steel-yellow-gold-silver-dial-mens-watch-116233-82817/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver",
+    "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch125",
+  "image": "images/watch125.jpg",
+  "reference": "116234",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-steel-white-gold-black-dial-mens-watch-116234-84033/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch126",
+  "image": "images/watch126.jpg",
+  "reference": "16014",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Silver",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-steel-white-gold-silver-dial-vintage-mens-watch-16014-81461/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": true
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch127",
+  "image": "images/watch127.jpg",
+  "reference": "16233",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Slate",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-36-steel-yellow-gold-slate-roman-dial-mens-watch-16233-papers-82442/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch128",
+  "image": "images/watch128.png",
+  "reference": "M126203-0058",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Olive-green",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126203-0058",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Olive-green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Olive-green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Olive-green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Olive-green",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch129",
+  "image": "images/watch129.png",
+  "reference": "M126231-0020",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and Everose gold",
+  "bezel": "Fluted",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and Everose gold",
+  "dial": "Bright black set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126231-0020",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bright black set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch130",
+  "image": "images/watch130.png",
+  "reference": "M126231-0053",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and Everose gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and Everose gold",
+  "dial": "Chocolate set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126231-0053",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch131",
+  "image": "images/watch131.png",
+  "reference": "M126234-0051",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Mint green",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126234-0051",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": true
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Mint green",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Mint green",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch132",
+  "image": "images/watch132.png",
+  "reference": "M126234-0071",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Dark grey set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126234-0071",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Dark grey set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Dark grey set with diamonds",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch133",
+  "image": "images/watch133.png",
+  "reference": "M126284RBR-0011",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel, white gold and diamonds",
+  "bezel": "Set with diamonds",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "White mother-of-pearl set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126284RBR-0011",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel, white gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch134",
+  "image": "images/watch134.jpg",
+  "reference": "126300",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Smooth",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Slate",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-rhodium-dial-mens-watch-126300-81966/",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed, set with diamonds",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch135",
+  "image": "images/watch135.jpg",
+  "reference": "126301",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and Everose gold",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and Everose gold",
+  "dial": "Sundust",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-everose-gold-sundust-dial-mens-watch-126301-box-card-73174/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Domed",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch136",
+  "image": "images/watch136.jpg",
+  "reference": "126333",
+  "name": "Datejust",
+  "nickname": "Wimbledon",
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Slate with green Roman numerals",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-yellow-gold-wimbledon-dial-mens-watch-126333-box-card-82561/",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": "Wimbledon",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": "James Cameron",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Wimbledon",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Wimbledon",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "James Cameron",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "James Cameron",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch137",
+  "image": "images/watch137.png",
+  "reference": "M126300-0029",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Smooth",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Bright blue",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126300-0029",
+  "answers": [
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Bright blue",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright blue",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch138",
+  "image": "images/watch138.png",
+  "reference": "M126331-0007",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and Everose gold",
+  "bezel": "Fluted",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and Everose gold",
+  "dial": "Sundust set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126331-0007",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Smooth",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Sundust set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch139",
+  "image": "images/watch139.png",
+  "reference": "M126333-0010",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Champagne-colour",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126333-0010",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel, yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch140",
+  "image": "images/watch140.png",
+  "reference": "M126333-0019",
+  "name": "Datejust",
+  "nickname": "Wimbledon",
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Slate with green Roman numerals",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126333-0019",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": "Wimbledon",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Wimbledon",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Wimbledon",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Polar",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Polar",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": "Polar",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate with green Roman numerals",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch141",
+  "image": "images/watch141.png",
+  "reference": "M126334-0014",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Slate",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126334-0014",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": true
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pink",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Pink",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pink",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch142",
+  "image": "images/watch142.png",
+  "reference": "M126334-0033",
+  "name": "Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Green ombré",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126334-0033",
+  "answers": [
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green ombré",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch143",
+  "image": "images/watch143.png",
+  "reference": "M128238-0045",
+  "name": "Day-Date",
+  "nickname": "President",
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Fluted",
+  "strapType": "President",
+  "strapMaterial": "Yellow gold",
+  "dial": "Champagne-colour",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M128238-0045",
+  "answers": [
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch144",
+  "image": "images/watch144.png",
+  "reference": "M228236-0018",
+  "name": "Day-Date",
+  "nickname": "President",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Platinum",
+  "bezel": "Fluted",
+  "strapType": "President",
+  "strapMaterial": "Platinum",
+  "dial": "Ice blue",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M228236-0018",
+  "answers": [
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "Ice blue",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Platinum",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Platinum",
+    "dial": "White mother-of-pearl set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch145",
+  "image": "images/watch145.png",
+  "reference": "M228238-0042",
+  "name": "Day-Date",
+  "nickname": "President",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Fluted",
+  "strapType": "President",
+  "strapMaterial": "Yellow gold",
+  "dial": "White",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M228238-0042",
+  "answers": [
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "White",
+    "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "White gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "White",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch146",
+  "image": "images/watch146.png",
+  "reference": "M228238-0069",
+  "name": "Day-Date",
+  "nickname": "President",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Fluted",
+  "strapType": "President",
+  "strapMaterial": "Yellow gold",
+  "dial": "Green ombré",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M228238-0069",
+  "answers": [
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": true
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Day-Date",
+    "nickname": "President",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fluted",
+    "strapType": "President",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green ombré",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch147",
+  "image": "images/watch147.jpg",
+  "reference": "214270",
+  "name": "Explorer",
+  "nickname": null,
+  "caseType": "Oyster, 39 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Smooth",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-explorer-i-39-steel-black-dial-mens-watch-214270-box-card-85208/",
+  "answers": [
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch148",
+  "image": "images/watch148.jpg",
+  "reference": "16570",
+  "name": "Explorer II",
+  "nickname": "Polar",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Fixed, 24-hour graduated",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "White",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-explorer-ii-steel-white-dial-mens-watch-16570-83666/",
+  "answers": [
+   {
+    "name": "Explorer II",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Polar",
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Polar",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": true
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": "Polar",
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch149",
+  "image": "images/watch149.jpg",
+  "reference": "16570",
+  "name": "Explorer II",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Fixed, 24-hour graduated",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-explorer-ii-steel-parachrom-black-dial-mens-watch-16570-84089/",
+  "answers": [
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch150",
+  "image": "images/watch150.jpg",
+  "reference": "226570",
+  "name": "Explorer II",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Fixed, 24-hour graduated",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-explorer-ii-42-steel-black-dial-mens-watch-226570-79398/",
+  "answers": [
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "White",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Fixed, 24-hour graduated",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "White",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch151",
+  "image": "images/watch151.jpg",
+  "reference": "116710",
+  "name": "GMT-Master II",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-steel-black-dial-green-hand-mens-watch-116710-85995/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch152",
+  "image": "images/watch152.jpg",
+  "reference": "116713LN",
+  "name": "GMT-Master II",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-steel-yellow-gold-black-dial-mens-watch-116713-82785/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch153",
+  "image": "images/watch153.jpg",
+  "reference": "116718LN",
+  "name": "GMT-Master II",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Green",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-yellow-gold-green-dial-mens-watch-116718-box-card-85442/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Meteorite",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Meteorite",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch154",
+  "image": "images/watch154.jpg",
+  "reference": "126710BLRO",
+  "name": "GMT-Master II",
+  "nickname": "Pepsi",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-steel-pepsi-blue-red-bezel-mens-watch-126710-card-80804/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bronze",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bronze",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and Everose gold",
+    "dial": "Bronze",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch155",
+  "image": "images/watch155.jpg",
+  "reference": "126720VTNR",
+  "name": "GMT-Master II",
+  "nickname": "Sprite",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-steel-sprite-green-black-bezel-mens-watch-126720-box-card-83631/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch156",
+  "image": "images/watch156.jpg",
+  "reference": "16710",
+  "name": "GMT-Master II",
+  "nickname": "Pepsi",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-blue-red-pepsi-bezel-black-dial-mens-watch-16710-86079/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batman",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and red Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch157",
+  "image": "images/watch157.jpg",
+  "reference": "16710",
+  "name": "GMT-Master II",
+  "nickname": "Coke",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-black-red-coke-bezel-error-dial-mens-watch-16710-84428/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black and red aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch158",
+  "image": "images/watch158.jpg",
+  "reference": "16713",
+  "name": "GMT-Master II",
+  "nickname": "Root Beer",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Bidirectional rotatable 24-hour, brown and gold aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Bronze",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-root-beer-steel-yellow-gold-mens-watch-16713-77559/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Bronze",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and gold aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bronze",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and gold aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Bronze",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and gold aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bronze",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Bronze",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Bronze",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch159",
+  "image": "images/watch159.jpg",
+  "reference": "16713",
+  "name": "GMT-Master II",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-steel-yellow-gold-black-dial-mens-watch-16713-82124/",
+  "answers": [
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Tiger iron",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Tiger iron",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Tiger iron",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch160",
+  "image": "images/watch160.jpg",
+  "reference": "M126710BLNR-0003",
+  "name": "GMT-Master II",
+  "nickname": "Batgirl",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-steel-batgirl-black-blue-bezel-mens-watch-126710-79834/",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batgirl",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batgirl",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Batgirl",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Pepsi",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, blue and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch161",
+  "image": "images/watch161.png",
+  "reference": "M126713GRNR-0001",
+  "name": "GMT-Master II",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126713GRNR-0001",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, grey and black Cerachrom insert",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch162",
+  "image": "images/watch162.png",
+  "reference": "M126715CHNR-0002",
+  "name": "GMT-Master II",
+  "nickname": "Root Beer",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Everose gold",
+  "dial": "Tiger iron",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126715CHNR-0002",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Tiger iron",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Tiger iron",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Coke",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 24-hour, brown and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Tiger iron",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch163",
+  "image": "images/watch163.png",
+  "reference": "M126720VTNR-0001",
+  "name": "GMT-Master II",
+  "nickname": "Sprite",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126720VTNR-0001",
+  "answers": [
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Sprite",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Bidirectional rotatable 24-hour, green and black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": "Root Beer",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Bidirectional rotatable 24-hour, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch164",
+  "image": "images/watch164.png",
+  "reference": "M279173-0007",
+  "name": "Lady-Datejust",
+  "nickname": null,
+  "caseType": "Oyster, 28 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted",
+  "strapType": "Jubilee",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Silver set with diamonds",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M279173-0007",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Silver set with diamonds",
+    "correct": true
+   },
+   {
+    "name": "Lady-Datejust",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Chocolate set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch165",
+  "image": "images/watch165.jpg",
+  "reference": "116400GV",
+  "name": "Milgauss",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Smooth",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-milgauss-steel-green-crystal-black-dial-mens-watch-116400gv-card-81555/",
+  "answers": [
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Z-blue",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Z-blue",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Z-blue",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch166",
+  "image": "images/watch166.jpg",
+  "reference": "116400GV",
+  "name": "Milgauss",
+  "nickname": "Z-Blue",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Smooth",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Z-blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-milgauss-steel-green-crystal-blue-dial-mens-watch-116400gv-card-84501/",
+  "answers": [
+   {
+    "name": "Milgauss",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Z-blue",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": "Z-Blue",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Z-blue",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": "Z-Blue",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Z-blue",
+    "correct": true
+   },
+   {
+    "name": "Milgauss",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": "Z-Blue",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Milgauss",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Smooth",
+    "strapType": "Oyster",
+    "strapMaterial": "RLX titanium",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch167",
+  "image": "images/watch167.png",
+  "reference": "M276208-0002",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 28 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Green stone",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M276208-0002",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Green stone",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green stone",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 28 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green stone",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch168",
+  "image": "images/watch168.png",
+  "reference": "M277200-0014",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 31 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Lavender",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M277200-0014",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Lavender",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Lavender",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Lavender",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Lavender",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Lavender",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Lavender",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch169",
+  "image": "images/watch169.png",
+  "reference": "M124200-0007",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 34 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Beige",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M124200-0007",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Beige",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Beige",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Beige",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Beige",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Beige",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Beige",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch170",
+  "image": "images/watch170.png",
+  "reference": "M124205-0002",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 34 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Everose gold",
+  "dial": "Blue stone",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M124205-0002",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Blue stone",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue stone",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue stone",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch171",
+  "image": "images/watch171.png",
+  "reference": "M124208-0001",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 34 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M124208-0001",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 34 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch172",
+  "image": "images/watch172.jpg",
+  "reference": "126000",
+  "name": "Oyster Perpetual",
+  "nickname": "Tiffany",
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Turquoise blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-steel-turquoise-blue-dial-mens-watch-126000-box-card-84423/",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Tiffany",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Tiffany",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Turquoise blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Tiffany",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Turquoise blue",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Red Sea-Dweller",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Turquoise blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Red Sea-Dweller",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Red Sea-Dweller",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Mother-of-pearl set with diamonds",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch173",
+  "image": "images/watch173.png",
+  "reference": "M126000-0014",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126000-0014",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Explorer",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold and diamonds",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch174",
+  "image": "images/watch174.png",
+  "reference": "M126000-0016",
+  "name": "Oyster Perpetual",
+  "nickname": "Celebration",
+  "caseType": "Oyster, 36 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Multicoloured, Jubilee motif",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126000-0016",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Multicoloured, Jubilee motif",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Polar",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Blue stone",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue stone",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Celebration",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Multicoloured, Jubilee motif",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Polar",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue stone",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": "Polar",
+    "caseType": "Oyster, 36 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Multicoloured, Jubilee motif",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch175",
+  "image": "images/watch175.jpg",
+  "reference": "114300",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 39 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-39-steel-blue-dial-mens-watch-114300-card-81975/",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 39 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Pistachio",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch176",
+  "image": "images/watch176.png",
+  "reference": "M134300-0006",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Pistachio",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M134300-0006",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Pistachio",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Silver",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Pistachio",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Silver",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch177",
+  "image": "images/watch177.png",
+  "reference": "M134303-0001",
+  "name": "Oyster Perpetual",
+  "nickname": null,
+  "caseType": "Oyster, 41 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Domed",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Slate",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M134303-0001",
+  "answers": [
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": true
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Set with diamonds",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Oyster Perpetual",
+    "nickname": null,
+    "caseType": "Oyster, 31 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Domed",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch178",
+  "image": "images/watch178.jpg",
+  "reference": "116600",
+  "name": "Sea-Dweller",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-seadweller-4000-steel-black-dial-mens-watch-116600-82544/",
+  "answers": [
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Air-King",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Air-King",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Air-King",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch179",
+  "image": "images/watch179.jpg",
+  "reference": "16600",
+  "name": "Sea-Dweller",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-seadweller-4000-steel-black-dial-mens-watch-16600-papers-81996/",
+  "answers": [
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 43 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 43 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 43 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sea-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch180",
+  "image": "images/watch180.jpg",
+  "reference": "326933",
+  "name": "Sky-Dweller",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-sky-dweller-steel-yellow-gold-black-dial-mens-watch-326933-box-card-82087/",
+  "answers": [
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch181",
+  "image": "images/watch181.jpg",
+  "reference": "326934",
+  "name": "Sky-Dweller",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "Oystersteel and white gold",
+  "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-sky-dweller-blue-dial-steel-white-gold-mens-watch-326934-74073/",
+  "answers": [
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Bright black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Bright black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch182",
+  "image": "images/watch182.png",
+  "reference": "M336933-0001",
+  "name": "Sky-Dweller",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Champagne-colour",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M336933-0001",
+  "answers": [
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": true
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Champagne-colour",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch183",
+  "image": "images/watch183.png",
+  "reference": "M336935-0008",
+  "name": "Sky-Dweller",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+  "strapType": "Jubilee",
+  "strapMaterial": "Everose gold",
+  "dial": "Slate",
+  "strapMaterialSource": "derived from case material",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M336935-0008",
+  "answers": [
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate",
+    "correct": true
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Slate",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Jubilee",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense white",
+    "correct": false
+   },
+   {
+    "name": "Sky-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Oystersteel and white gold",
+    "bezel": "Fluted, bidirectional rotatable Rolex Ring Command",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Intense white",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch184",
+  "image": "images/watch184.jpg",
+  "reference": "114060",
+  "name": "Submariner",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-no-date-steel-black-dial-ceramic-bezel-mens-watch-114060-83534/",
+  "answers": [
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Champagne-colour",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch185",
+  "image": "images/watch185.jpg",
+  "reference": "14060M",
+  "name": "Submariner",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-no-date-2-liner-steel-black-dial-mens-watch-14060-83454/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Sundust",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch186",
+  "image": "images/watch186.jpg",
+  "reference": "116610",
+  "name": "Submariner Date",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-date-steel-ceramic-bezel-black-dial-mens-watch-116610-card-79867/",
+  "answers": [
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Cosmograph Daytona",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch187",
+  "image": "images/watch187.jpg",
+  "reference": "116610LV",
+  "name": "Submariner Date",
+  "nickname": "Hulk",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Green",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-hulk-green-dial-steel-mens-watch-116610lv-card-79826/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": "Hulk",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Hulk",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Cookie Monster",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Cookie Monster",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Hulk",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Cookie Monster",
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch188",
+  "image": "images/watch188.jpg",
+  "reference": "116613",
+  "name": "Submariner Date",
+  "nickname": "Bluesy",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-steel-yellow-gold-blue-dial-bezel-mens-watch-116613-83739/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Green",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch189",
+  "image": "images/watch189.jpg",
+  "reference": "116613",
+  "name": "Submariner Date",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-steel-yellow-gold-black-dial-mens-watch-116613-box-card-83592/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "GMT-Master II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch190",
+  "image": "images/watch190.jpg",
+  "reference": "116618LB",
+  "name": "Submariner Date",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-yellow-gold-blue-dial-ceramic-bezel-mens-watch-116618-69589/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch191",
+  "image": "images/watch191.jpg",
+  "reference": "116619",
+  "name": "Submariner Date",
+  "nickname": "Smurf",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "White gold",
+  "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+  "strapType": "Oyster",
+  "strapMaterial": "White gold",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-white-gold-smurf-blue-dial-mens-watch-116619-86370/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": "Starbucks",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Starbucks",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Starbucks",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Green",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch192",
+  "image": "images/watch192.jpg",
+  "reference": "16610",
+  "name": "Submariner Date",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-date-steel-black-dial-mens-watch-16610-82365/",
+  "answers": [
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Land-Dweller",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch193",
+  "image": "images/watch193.jpg",
+  "reference": "16610LV",
+  "name": "Submariner Date",
+  "nickname": "Kermit",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel",
+  "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.bobswatches.com/used-rolex-submariner-16610lv-green-kermit.html",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": "Kermit",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Kermit",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Kermit",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel",
+    "bezel": "Unidirectional rotatable 60-minute, green aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel",
+    "dial": "Royal blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch194",
+  "image": "images/watch194.jpg",
+  "reference": "16613",
+  "name": "Submariner Date",
+  "nickname": "Bluesy",
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-steel-yellow-gold-blue-dial-mens-watch-16613-77220/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Bluesy",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": "Smurf",
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch195",
+  "image": "images/watch195.jpg",
+  "reference": "16613",
+  "name": "Submariner Date",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Oystersteel and yellow gold",
+  "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Oystersteel and yellow gold",
+  "dial": "Black",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-black-dial-steel-gold-yellow-mens-watch-16613-77223/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, black aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Oystersteel and yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Oystersteel and yellow gold",
+    "dial": "Royal blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch196",
+  "image": "images/watch196.jpg",
+  "reference": "16618",
+  "name": "Submariner Date",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "Blue",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-yellow-gold-blue-dial-mens-watch-16618-box-papers-77619/",
+  "answers": [
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": true
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 41 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue aluminium insert",
+    "strapType": "Oyster",
+    "strapMaterial": "White gold",
+    "dial": "Blue",
+    "correct": false
+   },
+   {
+    "name": "Submariner Date",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Unidirectional rotatable 60-minute, blue Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Blue",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch197",
+  "image": "images/watch197.jpg",
+  "reference": "16628",
+  "name": "Yacht-Master",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Bidirectional rotatable 60-minute, yellow gold with raised numerals",
+  "strapType": "Oyster",
+  "strapMaterial": "Yellow gold",
+  "dial": "White with sapphire hour markers",
+  "strapMaterialSource": "listed",
+  "source": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-40-yellow-gold-white-dial-mens-watch-16628-86416/",
+  "answers": [
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "White with sapphire hour markers",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, yellow gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "White with sapphire hour markers",
+    "correct": true
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "White with sapphire hour markers",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, yellow gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, Everose gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, yellow gold with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Yellow gold",
+    "dial": "Intense black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch198",
+  "image": "images/watch198.png",
+  "reference": "M126655-0002",
+  "name": "Yacht-Master",
+  "nickname": null,
+  "caseType": "Oyster, 40 mm",
+  "caseMaterial": "Everose gold",
+  "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "Intense black",
+  "strapMaterialSource": "Oysterflex design",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M126655-0002",
+  "answers": [
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Intense black",
+    "correct": true
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense black",
+    "correct": false
+   },
+   {
+    "name": "Explorer II",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, platinum with raised numerals",
+    "strapType": "Oyster",
+    "strapMaterial": "Everose gold",
+    "dial": "Intense black",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "watch199",
+  "image": "images/watch199.png",
+  "reference": "M226658-0001",
+  "name": "Yacht-Master",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "Yellow gold",
+  "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "Black",
+  "strapMaterialSource": "Oysterflex design",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M226658-0001",
+  "answers": [
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 37 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Everose gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Diamond-paved",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "Yellow gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": true
+   }
+  ]
+ },
+ {
+  "id": "watch200",
+  "image": "images/watch200.png",
+  "reference": "M226659-0002",
+  "name": "Yacht-Master",
+  "nickname": null,
+  "caseType": "Oyster, 42 mm",
+  "caseMaterial": "White gold",
+  "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+  "strapType": "Oysterflex",
+  "strapMaterial": "High-performance elastomer over flexible metal blades",
+  "dial": "Black",
+  "strapMaterialSource": "Oysterflex design",
+  "source": "https://www.kingsignwatch.com/en-us/rolex/watches/M226659-0002",
+  "answers": [
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": true
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "RLX titanium",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 40 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Black",
+    "correct": false
+   },
+   {
+    "name": "Yacht-Master",
+    "nickname": null,
+    "caseType": "Oyster, 42 mm",
+    "caseMaterial": "White gold",
+    "bezel": "Bidirectional rotatable 60-minute, black Cerachrom insert",
+    "strapType": "Oysterflex",
+    "strapMaterial": "High-performance elastomer over flexible metal blades",
+    "dial": "Chocolate",
     "correct": false
    }
   ]
