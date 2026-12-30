@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06281d">
+<title>Urhandleren · Watch Quiz</title>
+<style>
+  :root {
+    --green-900: #041d15;
+    --green-800: #06281d;
+    --green-700: #0b3b2b;
+    --gold: #c6a15b;
+    --gold-light: #e6cf98;
+    --ivory: #f7f3ea;
+    --paper: #fffdf8;
+    --ink: #14201b;
+    --muted: #6b746f;
+    --line: #e4dccb;
+    --loss: #a3342c;
+    --serif: "Cormorant Garamond", "Didot", "Bodoni 72", "Hoefler Text", Georgia, serif;
+    --sans: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--ivory);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    text-align: center;
+    color: var(--ivory);
+    background: radial-gradient(circle at 50% -40%, #14604a, var(--green-800) 60%, var(--green-900));
+    border-bottom: 3px solid var(--gold);
+    padding: calc(36px + env(safe-area-inset-top)) 20px 88px;
+  }
+  header svg { width: 52px; height: 52px; margin-bottom: 14px; }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(1.8rem, 6vw, 3rem);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  header p {
+    margin-top: 8px;
+    color: var(--gold-light);
+    font-size: .72rem;
+    letter-spacing: .32em;
+    text-transform: uppercase;
+  }
+  main {
+    max-width: 1000px;
+    margin: -52px auto 0;
+    padding: 0 16px calc(40px + env(safe-area-inset-bottom));
+  }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    box-shadow: 0 20px 50px -24px rgba(4, 29, 21, .35);
+    padding: 28px 22px;
+  }
+  @media (min-width: 480px) { .card { padding: 36px; } }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 1.6rem;
+    letter-spacing: .06em;
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  h2::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: -1px;
+    width: 48px; height: 2px;
+    background: var(--gold);
+  }
+  button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 14px;
+    background: transparent;
+    border: 1px solid var(--green-700);
+    border-radius: 3px;
+    color: var(--green-700);
+    font: 600 .72rem var(--sans);
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+  }
+  button:hover, button:focus-visible { background: var(--green-700); color: var(--ivory); }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--line);
+  }
+  .row span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 500; }
+  .row small { display: block; color: var(--muted); font-size: .75rem; margin-top: 2px; }
+  .result {
+    margin-top: 22px;
+    padding: 24px 20px;
+    text-align: center;
+    border-radius: 3px;
+    color: var(--ivory);
+    background: linear-gradient(150deg, var(--green-700), var(--green-900));
+    border: 1px solid var(--gold);
+    box-shadow: inset 0 0 0 4px var(--green-800), inset 0 0 0 5px rgba(198, 161, 91, .45);
+  }
+  .result .title { color: var(--gold-light); font-size: .72rem; letter-spacing: .36em; text-transform: uppercase; }
+  .result output {
+    display: block;
+    margin-top: 8px;
+    font-family: var(--serif);
+    font-size: clamp(2rem, 9vw, 2.8rem);
+    font-variant-numeric: lining-nums tabular-nums;
+    overflow-wrap: anywhere;
+  }
+  .result .percent { margin-top: 4px; min-height: 1.4em; color: var(--gold-light); font-size: 1rem; font-variant-numeric: tabular-nums; }
+  [hidden] { display: none !important; }
+  .panel { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .single { grid-template-columns: minmax(0, 488px); justify-content: center; }
+  @media (min-width: 820px) {
+    /* photo card and answer card share width and height, the image fills its card */
+    #quiz { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+    #quiz .photo { position: relative; }
+    #quiz .photo img { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); max-height: none; }
+  }
+  .note { margin-top: 16px; color: var(--muted); font-size: .76rem; line-height: 1.6; text-align: center; }
+  p.lead { line-height: 1.6; margin-bottom: 18px; }
+  button.primary { background: var(--green-700); color: var(--ivory); }
+  button.primary:hover, button.primary:focus-visible { background: var(--green-900); }
+  button:disabled { opacity: .4; cursor: default; pointer-events: none; }
+  .photo { background: #fff; padding: 12px; }
+  @media (min-width: 480px) { .photo { padding: 12px; } }
+  .photo img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: contain; }
+  @media (max-width: 819px) { .photo img { max-height: 46vh; } }
+  .bar { height: 3px; background: var(--line); margin: -8px 0 20px; }
+  .bar div { height: 100%; background: var(--gold); transition: width .2s; }
+  /* answer options reuse the button frame, with normal text inside */
+  button.option { display: block; text-align: left; text-transform: none; letter-spacing: 0; font: 400 .9rem/1.5 var(--sans); color: var(--ink); border-color: var(--line); margin: 0 0 12px; background: #fff; }
+  button.option:hover { background: #fff; color: var(--ink); border-color: var(--gold); }
+  button.option:focus-visible { background: #fff; color: var(--ink); outline: 3px solid var(--green-700); outline-offset: 2px; }
+  .specs { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; }
+  .specs b { color: var(--muted); font-size: .66rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; line-height: 2.1; }
+  .specs i { font-style: normal; }
+  .specs i.wrong { color: var(--loss); font-weight: 600; text-decoration: line-through; }
+  .specs i.right { color: var(--green-700); font-weight: 600; }
+  .review { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px dashed var(--line); }
+  .review img { width: 100%; height: auto; }
+  .review h3 { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; margin-bottom: 8px; }
+  .review h4 { margin: 12px 0 4px; font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+  .review .ok { color: var(--green-700); }
+  .review .bad { color: var(--loss); }
+  .review { font-size: .9rem; line-height: 1.5; }
+  @media (min-width: 900px) { #results { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); } }
+  h2:focus { outline: none; }
+  #quiz h2 { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; }
+  #tally { color: var(--green-700); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  button.option[aria-disabled="true"] { cursor: default; }
+  button.option[aria-disabled="true"]:not(.correct, .incorrect) { opacity: .45; border-color: var(--line); }
+  button.option.correct, button.option.correct:hover { border-color: var(--green-700); background: #dcefdc; box-shadow: inset 0 0 0 2px var(--green-700); }
+  button.option.incorrect, button.option.incorrect:hover { border-color: var(--loss); background: #f8e3e1; box-shadow: inset 0 0 0 2px var(--loss); }
+  .verdict { display: block; margin-bottom: 6px; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+  .correct .verdict { color: var(--green-700); }
+  .incorrect .verdict { color: var(--loss); }
+  #r-score { font-size: 2.2rem; white-space: nowrap; }
+  @media (min-width: 1150px) {
+    main { max-width: 1240px; }
+    #options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 64 64" fill="none" stroke="#c6a15b" aria-hidden="true">
+    <circle cx="32" cy="32" r="29" stroke-width="2"/>
+    <circle cx="32" cy="32" r="24" stroke-width=".8"/>
+    <path d="M32 10v5M32 49v5M10 32h5M49 32h5" stroke-width="2"/>
+    <path d="M32 32L21 25M32 32l13-13" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="2.5" fill="#c6a15b"/>
+  </svg>
+  <h1>Urhandleren</h1>
+  <p>Watch Quiz</p>
+</header>
+
+<main>
+<div class="panel single" id="start">
+  <section class="card">
+    <h2 tabindex="-1">Rolex quiz</h2>
+    <p class="lead">20 random watches. For each photo, pick the one description where every detail is right: model, nickname, case, material, bezel, strap and dial. You see the solution right after each answer and a summary at the end.</p>
+    <button type="button" class="primary" id="start-button">Start quiz</button>
+    <p class="note" id="start-note"></p>
+  </section>
+</div>
+
+<div class="panel" id="quiz" hidden>
+  <div class="card photo"><img id="photo" width="800" height="1180" alt="The watch to identify"></div>
+  <section class="card">
+    <h2 tabindex="-1"><span id="question"></span><span id="tally" aria-live="polite"></span></h2>
+    <div class="bar"><div id="progress"></div></div>
+    <div id="options" role="group" aria-labelledby="question"></div>
+    <button type="button" class="primary" id="next" disabled>Next</button>
+    <button type="button" id="quit">Quit quiz</button>
+    <p class="sr-only" id="verdict" aria-live="assertive"></p>
+    <p class="note">Keys 1–6 choose an answer, Enter continues. The first choice counts.</p>
+  </section>
+</div>
+
+<div class="panel" id="results" hidden>
+  <section class="card">
+    <h2 tabindex="-1">Result</h2>
+    <div class="row"><span>Correct</span><span id="r-right"></span></div>
+    <div class="row"><span>Wrong</span><span id="r-wrong"></span></div>
+    <div class="row"><span>Time</span><span id="r-time"></span></div>
+    <div class="result" id="r-box">
+      <div class="title">Score</div>
+      <output id="r-score"></output>
+    </div>
+    <button type="button" class="primary" id="again">New quiz</button>
+  </section>
+  <section class="card">
+    <h2>Your answers</h2>
+    <div id="review"></div>
+  </section>
+</div>
+</main>
+
+<script src="watches.js"></script>
+<script>
+  const QUESTIONS = 20;
+  const $ = id => document.getElementById(id);
+  const watches = window.WATCHES || [];
+  let round = [], picks = [], index = 0, startedAt = 0;
+
+  function shuffle(list) {
+    const a = [...list];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  const lines = a => [
+    ["Model", a.name],
+    ...(a.nickname ? [["Nickname", a.nickname]] : []),
+    ["Case", a.caseType],
+    ["Material", a.caseMaterial],
+    ["Bezel", a.bezel],
+    ["Strap", `${a.strapType} · ${a.strapMaterial}`],
+    ["Dial", a.dial],
+  ];
+
+  // With `truth` given, the values that differ from it are marked.
+  function specs(answer, truth, mark) {
+    const correct = truth && lines(truth);
+    return `<span class="specs">${lines(answer).map(([label, value], i) =>
+      `<b>${label}</b><i class="${correct && correct[i][1] !== value ? mark : ""}">${value}</i>`).join("")}</span>`;
+  }
+
+  function show(screen) {
+    for (const id of ["start", "quiz", "results"]) $(id).hidden = id !== screen;
+    window.scrollTo(0, 0);
+    $(screen).querySelector("h2").focus({ preventScroll: true });
+  }
+
+  function start() {
+    round = shuffle(watches).slice(0, QUESTIONS).map(watch => ({ watch, answers: shuffle(watch.answers) }));
+    picks = [];
+    index = 0;
+    startedAt = Date.now();
+    showQuestion();
+  }
+
+  function showQuestion() {
+    const { watch, answers } = round[index];
+    $("photo").src = watch.image;
+    $("question").textContent = `Watch ${index + 1} of ${round.length}`;
+    $("tally").textContent = `Correct: ${score()}`;
+    $("verdict").textContent = "";
+    $("progress").style.width = `${index / round.length * 100}%`;
+    $("options").innerHTML = answers.map((a, i) =>
+      `<button type="button" class="option" data-i="${i}">${specs(a)}</button>`).join("");
+    $("next").disabled = true;
+    $("next").textContent = index === round.length - 1 ? "See result" : "Next";
+    show("quiz");
+    if (round[index + 1]) new Image().src = round[index + 1].watch.image; // preload
+  }
+
+  const score = () => picks.filter((pick, i) => round[i].answers[pick].correct).length;
+
+  // The first choice counts: it locks the question and shows the solution.
+  function choose(i) {
+    const { answers } = round[index];
+    if (!answers[i] || picks[index] !== undefined) return;
+    picks[index] = i;
+    const picked = answers[i];
+    const truth = answers.find(a => a.correct);
+    [...$("options").children].forEach((button, n) => {
+      button.setAttribute("aria-disabled", "true");
+      if (answers[n].correct) {
+        button.classList.add("correct");
+        button.innerHTML = `<span class="verdict">✓ Correct answer</span>` +
+          (picked.correct ? specs(truth) : specs(truth, picked, "right"));
+      } else if (n === i) {
+        button.classList.add("incorrect");
+        button.innerHTML = `<span class="verdict">✗ Your answer</span>` + specs(picked, truth, "wrong");
+      }
+    });
+    $("tally").textContent = `Correct: ${score()}`;
+    $("verdict").textContent = picked.correct ? "Correct" : "Wrong, the correct answer is highlighted";
+    $("progress").style.width = `${(index + 1) / round.length * 100}%`;
+    $("next").disabled = false;
+    $("next").focus({ preventScroll: true });
+  }
+
+  function next() {
+    if (picks[index] === undefined) return;
+    index++;
+    if (index < round.length) showQuestion();
+    else showResults();
+  }
+
+  function showResults() {
+    const graded = round.map(({ watch, answers }, i) => {
+      const picked = answers[picks[i]];
+      return { watch, picked, truth: answers.find(a => a.correct), ok: picked.correct };
+    });
+    const right = graded.filter(g => g.ok).length;
+    const seconds = Math.round((Date.now() - startedAt) / 1000);
+    $("r-right").textContent = right;
+    $("r-wrong").textContent = graded.length - right;
+    $("r-time").textContent = `${Math.floor(seconds / 60)} min ${seconds % 60} s`;
+    $("r-score").textContent = `${right} / ${graded.length} · ${Math.round(right / graded.length * 100)} %`;
+    $("r-box").classList.toggle("loss", right < graded.length / 2);
+    $("review").innerHTML = graded.map((g, i) => `
+      <article class="review">
+        <img src="${g.watch.image}" alt="" loading="lazy">
+        <div>
+          <h3 class="${g.ok ? "ok" : "bad"}">${i + 1}. ${g.ok ? "✓ Correct" : "✗ Wrong"}</h3>
+          ${g.ok ? specs(g.truth) : `<h4>Your answer</h4>${specs(g.picked, g.truth, "wrong")}
+          <h4>Correct answer</h4>${specs(g.truth, g.picked, "right")}`}
+          <p class="note">Ref. ${g.watch.reference} · ${g.watch.id}</p>
+        </div>
+      </article>`).join("");
+    show("results");
+  }
+
+  $("start-button").addEventListener("click", start);
+  $("again").addEventListener("click", start);
+  $("next").addEventListener("click", next);
+  $("quit").addEventListener("click", () => show("start"));
+  $("options").addEventListener("click", e => {
+    const button = e.target.closest(".option");
+    if (button) choose(Number(button.dataset.i));
+  });
+  document.addEventListener("keydown", e => {
+    if ($("quiz").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (/^[1-6]$/.test(e.key)) choose(Number(e.key) - 1);
+    else if (e.key === "Enter" && e.target.tagName !== "BUTTON") next();
+  });
+
+  $("start-button").disabled = watches.length < QUESTIONS;
+  $("start-note").textContent = watches.length
+    ? `${watches.length} watches in the collection.` : "Could not load watches.js.";
+</script>
+</body>
+</html>
